@@ -1,21 +1,23 @@
 # Storage groups
 
-MinetorioGroups adds these 163 group filters to Minetorio's movers. They are made for an automatic
-storage system: give each storage location its own group (or a few), and every item has one place to go.
+MinetorioGroups adds these 148 group filters to Minetorio's movers. They are made for an automatic
+storage system: give each storage location its own group, or a few. An item is never in two of them.
 
 In a mover's filter menu they're called "Storage: Cobblestone", "Storage: Stone" and so on. Set the
 Lookup to `storage` to see only these.
 
 ## How the groups were chosen
 
-1. **One item, one group.** A test checks the whole item list of Minecraft 26.3 and Minetorio 1.0.5
-   against this.
-2. **Size follows expected volume.** Bulk items (cobblestone, iron, rotten flesh) share with few or no
-   others. Things you keep a handful of (flowers, sherds, decorations) are in wide groups. Volumes are
-   estimates from how items are obtained, not measurements from the server.
+1. **One item, one group at most.** A test checks the whole item list of Minecraft 26.3 and Minetorio
+   1.0.5 against this.
+2. **Size follows expected volume.** Bulk items (cobblestone, iron, coal) share with few others. Things
+   you keep a handful of (flowers, sherds, decorations) are in wide groups. Volumes are estimates from how
+   items are obtained, not measurements from the server.
 3. **When in doubt, smaller.** A mover can hold several groups, so small ones can be combined, but a big
    one can't be split. For example, use all the log groups together for one log storage.
-4. **Things made from each other stay together** when they are mostly the same material (ingot, nugget,
+4. **At least three items.** A mover can also filter on single items, so a smaller group wouldn't save any
+   work. Those items are listed under [Add these directly](#add-these-directly).
+5. **Things made from each other stay together** when they are mostly the same material (ingot, nugget,
    block). Raw materials and crafted building blocks are usually separate.
 
 ## Good to know
@@ -57,30 +59,22 @@ Mined in bulk, so each group is one rock and its cut shapes.
 | **Sulfur Rock** | 15 | The Minecraft sulfur blocks and spikes. Named "Rock" because Minetorio has its own Sulfur item (see Factory Chemicals). |
 | **Dirt** | 6 | Dirt, coarse and rooted dirt, grass, podzol and mycelium. Bulk dirt plus rarer relatives you'd look for next to it. |
 | **Mud** | 7 | Mud, packed mud, mud bricks and muddy mangrove roots. |
-| **Gravel & Flint** | 2 | Gravel and the flint that drops from it. |
-| **Sand** | 2 | Sand and red sand. Bulk input for glass, concrete and Minetorio's sifter and infuser. |
 | **Sandstone** | 20 | Every yellow and red sandstone block. A building material, so it doesn't compete with raw sand. |
 | **Clay & Bricks** | 7 | Clay, clay balls, bricks and brick blocks: one production line. |
 | **Snow & Ice** | 6 | Snowballs, snow and all three ices. |
-| **Obsidian** | 2 | Obsidian and crying obsidian. |
 
 ## Ores and metals
 
-Split per metal, because iron and copper dominate a Minetorio factory.
+Ingots are split per metal, because iron and copper dominate a Minetorio factory.
 
 | Group | Items | What's in it and why |
 | :--- | ---: | :--- |
-| **Raw Iron** | 2 | Raw iron and its block. Likely the busiest ore in the factory, so it gets its own space. |
-| **Raw Copper** | 2 | Raw copper and its block. Copper veins and the Moon's resource zones produce a lot of it. |
-| **Raw Gold** | 2 | Raw gold and its block. Split off so all three raw ores work the same way. |
 | **Ore Blocks** | 18 | All silk-touched ores. Few people store these in quantity, so one group covers every metal. |
 | **Iron** | 3 | Ingots, nuggets and blocks: one metal in three sizes. |
 | **Copper** | 3 | Ingots, nuggets and the plain copper block. Weathered and cut copper is decoration (see Copper Blocks). |
 | **Gold** | 3 | Ingots, nuggets and blocks. |
 | **Netherite** | 4 | Ingots, scrap, blocks and ancient debris. Rare, but valuable enough to keep separate. |
 | **Coal** | 3 | Coal, charcoal and coal blocks: the fuel store. |
-| **Redstone** | 2 | Dust and blocks. Parts made from it are in Redstone Parts. |
-| **Lapis** | 2 | Lapis and its block. One ore drops a lot, so it fills up faster than other gems. |
 | **Diamonds & Emeralds** | 4 | Both gems and their blocks. Low volume, so they share. |
 | **Quartz** | 10 | Quartz and every quartz block. |
 
@@ -90,10 +84,8 @@ Split per metal, because iron and copper dominate a Minetorio factory.
 | :--- | ---: | :--- |
 | **Netherrack** | 4 | Netherrack, both nyliums and magma blocks. Bulk from any Nether digging. |
 | **Nether Bricks** | 12 | The brick item and all normal and red nether brick blocks. |
-| **Soul Sand & Soil** | 2 | Soul sand and soul soil. They generate together, and the sifter uses both. |
 | **Basalt** | 3 | Basalt, polished and smooth. Bulk from basalt deltas or a generator. |
 | **Blackstone** | 15 | All blackstone blocks, including gilded. Its button and pressure plate are with the other buttons. |
-| **Glowstone** | 2 | Dust and block. Separate from Lights because Minetorio's Glowstone Generator burns it as fuel. |
 | **Nether Plants** | 9 | Fungi, roots, sprouts, vines and wart blocks. Nether wart itself is in Brewing Ingredients. |
 | **End Stone** | 5 | End stone and its bricks. The End's bulk block. |
 | **Purpur & Chorus** | 7 | Chorus fruit, chorus flowers and the purpur made from them. |
@@ -145,11 +137,9 @@ Auto-farmed crops get small groups.
 
 | Group | Items | What's in it and why |
 | :--- | ---: | :--- |
-| **Wheat** | 2 | Wheat and hay bales. Also the feed for an Auto Breeder. |
 | **Root Crops** | 4 | Carrots, potatoes (also poisonous) and beetroot. Harvested together by the same farm. |
 | **Melons & Pumpkins** | 4 | Both crops, melon slices and carved pumpkins. |
 | **Sugar Cane & Paper** | 3 | Sugar cane, and the sugar and paper made from it. |
-| **Cactus** | 2 | Cactus and the flowers that grow on it. A bulk farm of its own. |
 | **Berries & Cocoa** | 3 | Sweet berries, glow berries and cocoa beans. Small side crops. |
 | **Seeds** | 6 | All seeds and pitcher pods. Wheat seeds pile up, so they need a place away from the crops. |
 | **Raw Meat** | 5 | The five raw meats, ready to feed a smoker. |
@@ -167,13 +157,10 @@ One farm's output per group.
 | **Leather & Hides** | 4 | Leather, rabbit hide, and armadillo and turtle scutes. |
 | **Eggs & Feathers** | 4 | The three chicken eggs and feathers: what a chicken farm or an Auto Plucker produces. |
 | **Honey** | 6 | Honey, honeycomb, their blocks, hives and nests. |
-| **Rotten Flesh** | 1 | On its own: zombie farms make huge amounts, and it would bury whatever shared its space. |
 | **Bones** | 3 | Bones, bone meal and bone blocks. |
 | **Arrows** | 3 | Normal, spectral and tipped arrows. Also the ammo supply for Bow Turrets. |
 | **String & Spider Eyes** | 3 | String, spider eyes and cobwebs: spider drops. |
 | **Gunpowder & Explosives** | 6 | Gunpowder and what it's made into: TNT, fireworks and fire charges. End crystals join as a rare explosive. |
-| **Slime** | 2 | Slime balls and blocks. |
-| **Ender Pearls** | 2 | Ender pearls and eyes of ender. Enderman farms produce plenty. |
 | **Blaze & Breeze** | 4 | Rods, blaze powder and wind charges. |
 
 ## Ocean
@@ -245,7 +232,7 @@ Mostly unstackable, so one kind per group.
 
 | Group | Items | What's in it and why |
 | :--- | ---: | :--- |
-| **Enchanted Books** | 1 | All single-enchantment books at every level. Large and unstackable, so on its own. |
+| **Enchanted Books** | 1 | All single-enchantment books at every level. One item type, but still a group: books only match with their exact enchantment, so you'd have to add over a hundred by hand. |
 | **Potions & Bottles** | 6 | Every standard potion, glass bottles, bottles o' enchanting and ominous bottles. |
 | **Brewing Ingredients** | 8 | Nether wart, ghast tears, magma cream and other items mainly used for brewing. |
 | **Smithing Templates** | 19 | All armor trims and the netherite upgrade. |
@@ -287,9 +274,28 @@ Factory intermediates, made in bulk.
 | **Suits & Power Armor** | 16 | Power armor and its chips, hazmat, space suit and oxygen mask. |
 | **Minetorio Tools** | 11 | Wire, pipe and module tools, meters, special bows and the tunnel pickaxe. |
 
-## Not in any group
+## Add these directly
 
-Left out on purpose, in `not-grouped`:
+These have no group, because it would hold only one or two items. Add them to a mover as single items,
+or they end up in the overflow chest. Many are bulk items that deserve their own storage.
+
+| Add | Notes |
+| :--- | :--- |
+| Raw iron, raw iron block | Same for raw copper and raw gold. |
+| Redstone dust, redstone block | Parts made from it are in **Redstone Parts**. |
+| Lapis lazuli, lapis block | |
+| Sand, red sand | |
+| Gravel, flint | |
+| Obsidian, crying obsidian | |
+| Soul sand, soul soil | |
+| Glowstone dust, glowstone | Fuel for Minetorio's Glowstone Generator. |
+| Wheat, hay bale | |
+| Cactus, cactus flower | |
+| Rotten flesh | |
+| Slime ball, slime block | |
+| Ender pearl, eye of ender | |
+
+## Left out on purpose
 
 - **Creative-only or unobtainable items:** spawn eggs, command blocks, bedrock, barriers, infested blocks,
   spawners, budding amethyst, reinforced deepslate, farmland and similar.

@@ -47,7 +47,7 @@ class BundledGroupsTest {
     }
 
     @Test
-    void everyItemIsInExactlyOneGroup() throws IOException {
+    void everyItemIsInOneGroupOrLeftOutOnPurpose() throws IOException {
         GroupResolver.Result result = resolve();
         assertEquals(List.of(), result.ungrouped());
         assertEquals(List.of(), result.conflicts());
@@ -55,6 +55,15 @@ class BundledGroupsTest {
 
         List<String> grouped = result.groups().values().stream().flatMap(List::stream).toList();
         assertEquals(grouped.size(), new LinkedHashSet<>(grouped).size());
+    }
+
+    /** Smaller groups save nothing over adding the items to a filter directly. */
+    @Test
+    void groupsHaveAtLeastThreeItems() throws IOException {
+        List<String> small = resolve().groups().entrySet().stream()
+            .filter(group -> group.getValue().size() < 3).map(java.util.Map.Entry::getKey).toList();
+        // One item type, but over a hundred variants that can't be picked as "any enchanted book".
+        assertEquals(List.of("Enchanted Books"), small);
     }
 
     @Test

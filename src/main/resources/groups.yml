@@ -33,37 +33,27 @@ groups:
   Sulfur Rock: [SULFUR, SULFUR_*, POLISHED_SULFUR*, CHISELED_SULFUR, POTENT_SULFUR]
   Dirt: [DIRT, COARSE_DIRT, ROOTED_DIRT, GRASS_BLOCK, PODZOL, MYCELIUM]
   Mud: [MUD, PACKED_MUD, MUD_BRICK*, MUDDY_MANGROVE_ROOTS]
-  Gravel & Flint: [GRAVEL, FLINT]
-  Sand: [SAND, RED_SAND]
   Sandstone: ["*SANDSTONE*"]
   Clay & Bricks: [CLAY, CLAY_BALL, BRICK, BRICKS, BRICK_*]
   Snow & Ice: [SNOW, SNOW_BLOCK, SNOWBALL, ICE, PACKED_ICE, BLUE_ICE]
-  Obsidian: [OBSIDIAN, CRYING_OBSIDIAN]
 
-  # Ores and metals: split per metal, because iron and copper dominate a Minetorio factory.
-  Raw Iron: [RAW_IRON, RAW_IRON_BLOCK]
-  Raw Copper: [RAW_COPPER, RAW_COPPER_BLOCK]
-  Raw Gold: [RAW_GOLD, RAW_GOLD_BLOCK]
+  # Ores and metals: ingots are split per metal, because iron and copper dominate a Minetorio factory.
   Ore Blocks: ["*_ORE"]
   Iron: [IRON_INGOT, IRON_NUGGET, IRON_BLOCK]
   Copper: [COPPER_INGOT, COPPER_NUGGET, COPPER_BLOCK]
   Gold: [GOLD_INGOT, GOLD_NUGGET, GOLD_BLOCK]
   Netherite: [NETHERITE_INGOT, NETHERITE_SCRAP, NETHERITE_BLOCK, ANCIENT_DEBRIS]
   Coal: [COAL, CHARCOAL, COAL_BLOCK]
-  Redstone: [REDSTONE, REDSTONE_BLOCK]
-  Lapis: [LAPIS_LAZULI, LAPIS_BLOCK]
   Diamonds & Emeralds: [DIAMOND, DIAMOND_BLOCK, EMERALD, EMERALD_BLOCK]
   Quartz: [QUARTZ, QUARTZ_*, SMOOTH_QUARTZ*, CHISELED_QUARTZ_BLOCK]
 
   # Nether and End.
   Netherrack: [NETHERRACK, CRIMSON_NYLIUM, WARPED_NYLIUM, MAGMA_BLOCK]
   Nether Bricks: [NETHER_BRICK*, RED_NETHER_BRICK*, CHISELED_NETHER_BRICKS, CRACKED_NETHER_BRICKS]
-  Soul Sand & Soil: [SOUL_SAND, SOUL_SOIL]
   Basalt: [BASALT, POLISHED_BASALT, SMOOTH_BASALT]
   Blackstone:
     [BLACKSTONE*, POLISHED_BLACKSTONE*, GILDED_BLACKSTONE, CHISELED_POLISHED_BLACKSTONE,
      CRACKED_POLISHED_BLACKSTONE_BRICKS]
-  Glowstone: [GLOWSTONE, GLOWSTONE_DUST]
   Nether Plants:
     [CRIMSON_FUNGUS, WARPED_FUNGUS, CRIMSON_ROOTS, WARPED_ROOTS, NETHER_SPROUTS, TWISTING_VINES,
      WEEPING_VINES, NETHER_WART_BLOCK, WARPED_WART_BLOCK]
@@ -115,11 +105,9 @@ groups:
   Sculk: [SCULK, SCULK_*, CALIBRATED_SCULK_SENSOR, ECHO_SHARD]
 
   # Crops and food: auto-farmed crops get small groups.
-  Wheat: [WHEAT, HAY_BLOCK]
   Root Crops: [CARROT, POTATO, POISONOUS_POTATO, BEETROOT]
   Melons & Pumpkins: [MELON, MELON_SLICE, PUMPKIN, CARVED_PUMPKIN]
   Sugar Cane & Paper: [SUGAR_CANE, SUGAR, PAPER]
-  Cactus: [CACTUS, CACTUS_FLOWER]
   Berries & Cocoa: [SWEET_BERRIES, GLOW_BERRIES, COCOA_BEANS]
   Seeds: ["*_SEEDS", PITCHER_POD]
   Raw Meat: [BEEF, PORKCHOP, CHICKEN, MUTTON, RABBIT]
@@ -133,13 +121,10 @@ groups:
   Leather & Hides: [LEATHER, RABBIT_HIDE, ARMADILLO_SCUTE, TURTLE_SCUTE]
   Eggs & Feathers: [EGG, BROWN_EGG, BLUE_EGG, FEATHER]
   Honey: [HONEYCOMB, HONEYCOMB_BLOCK, HONEY_BLOCK, HONEY_BOTTLE, BEEHIVE, BEE_NEST]
-  Rotten Flesh: [ROTTEN_FLESH]
   Bones: [BONE, BONE_MEAL, BONE_BLOCK]
   Arrows: [ARROW, SPECTRAL_ARROW, TIPPED_ARROW]
   String & Spider Eyes: [STRING, SPIDER_EYE, COBWEB]
   Gunpowder & Explosives: [GUNPOWDER, TNT, FIRE_CHARGE, FIREWORK_STAR, FIREWORK_ROCKET, END_CRYSTAL]
-  Slime: [SLIME_BALL, SLIME_BLOCK]
-  Ender Pearls: [ENDER_PEARL, ENDER_EYE]
   Blaze & Breeze: [BLAZE_ROD, BLAZE_POWDER, BREEZE_ROD, WIND_CHARGE]
 
   # Ocean.
@@ -280,12 +265,72 @@ groups:
      Counter", "mt:Portable Crafter", "mt:Tunnel Pickaxe", "mt:Auto Bow", "mt:Burst Bow", "mt:Explosive
      Crossbow"]
 
-# Left out on purpose: creative-only or unobtainable items, and Minetorio's debug devices.
-# An item that is in neither list is named in the log at startup.
+# Items that get no group. An item that is in neither list is named in the log at startup.
 not-grouped:
-  [BARRIER, BEDROCK, LIGHT, STRUCTURE_BLOCK, STRUCTURE_VOID, JIGSAW, TEST_BLOCK, TEST_INSTANCE_BLOCK,
-   DEBUG_STICK, KNOWLEDGE_BOOK, COMMAND_BLOCK, CHAIN_COMMAND_BLOCK, REPEATING_COMMAND_BLOCK,
-   COMMAND_BLOCK_MINECART, SPAWNER, TRIAL_SPAWNER, VAULT, "*_SPAWN_EGG", INFESTED_*, BUDDING_AMETHYST,
-   REINFORCED_DEEPSLATE, END_PORTAL_FRAME, PETRIFIED_OAK_SLAB, FARMLAND, DIRT_PATH, CHORUS_PLANT,
-   FROGSPAWN, SUSPICIOUS_SAND, SUSPICIOUS_GRAVEL, "mt:Smoothstone", "mt:Any Concrete", "mt:Cold Fusion
-   Reactor", "mt:Pollution Generator", "mt:Pollution Deleter", "mt:Item Forge"]
+  # Add these to a filter directly. A group of one or two items wouldn't save any work.
+  - GRAVEL
+  - FLINT
+  - SAND
+  - RED_SAND
+  - OBSIDIAN
+  - CRYING_OBSIDIAN
+  - RAW_IRON
+  - RAW_IRON_BLOCK
+  - RAW_COPPER
+  - RAW_COPPER_BLOCK
+  - RAW_GOLD
+  - RAW_GOLD_BLOCK
+  - REDSTONE
+  - REDSTONE_BLOCK
+  - LAPIS_LAZULI
+  - LAPIS_BLOCK
+  - SOUL_SAND
+  - SOUL_SOIL
+  - GLOWSTONE
+  - GLOWSTONE_DUST
+  - WHEAT
+  - HAY_BLOCK
+  - CACTUS
+  - CACTUS_FLOWER
+  - ROTTEN_FLESH
+  - SLIME_BALL
+  - SLIME_BLOCK
+  - ENDER_PEARL
+  - ENDER_EYE
+
+  # Creative-only or unobtainable items, and Minetorio's debug devices.
+  - BARRIER
+  - BEDROCK
+  - LIGHT
+  - STRUCTURE_BLOCK
+  - STRUCTURE_VOID
+  - JIGSAW
+  - TEST_BLOCK
+  - TEST_INSTANCE_BLOCK
+  - DEBUG_STICK
+  - KNOWLEDGE_BOOK
+  - COMMAND_BLOCK
+  - CHAIN_COMMAND_BLOCK
+  - REPEATING_COMMAND_BLOCK
+  - COMMAND_BLOCK_MINECART
+  - SPAWNER
+  - TRIAL_SPAWNER
+  - VAULT
+  - "*_SPAWN_EGG"
+  - INFESTED_*
+  - BUDDING_AMETHYST
+  - REINFORCED_DEEPSLATE
+  - END_PORTAL_FRAME
+  - PETRIFIED_OAK_SLAB
+  - FARMLAND
+  - DIRT_PATH
+  - CHORUS_PLANT
+  - FROGSPAWN
+  - SUSPICIOUS_SAND
+  - SUSPICIOUS_GRAVEL
+  - "mt:Smoothstone"
+  - "mt:Any Concrete"
+  - "mt:Cold Fusion Reactor"
+  - "mt:Pollution Generator"
+  - "mt:Pollution Deleter"
+  - "mt:Item Forge"
