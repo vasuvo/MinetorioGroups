@@ -1,0 +1,8 @@
+name: MinetorioGroups
+version: "${version}"
+main: io.vasuvo.minetoriogroups.MinetorioGroupsPlugin
+api-version: "26.3"
+description: Adds storage-friendly group filters to Minetorio movers, with every item in exactly one group.
+authors: [vasuvo]
+website: https://github.com/vasuvo/MinetorioGroups
+depend: [Minetorio]

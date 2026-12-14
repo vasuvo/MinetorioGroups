@@ -1,0 +1,222 @@
+mt:Advanced Assembler
+mt:Advanced Bow Turret
+mt:Advanced Circuit
+mt:Advanced Spare Parts
+mt:Air Scrubber
+mt:Any Concrete
+mt:Artillery Beacon
+mt:Artillery Device
+mt:Artillery Shell
+mt:Asteroid Collector
+mt:Atlas
+mt:Atmospheric Controller
+mt:Auto Bow
+mt:Auto Breaker
+mt:Auto Breeder
+mt:Auto Butcher
+mt:Auto Cauldron
+mt:Auto Collector
+mt:Auto Duster
+mt:Auto Harvester
+mt:Auto Logger
+mt:Auto Milker
+mt:Auto Miner
+mt:Auto Placer
+mt:Auto Planter
+mt:Auto Plucker
+mt:Auto Shearer
+mt:Auto Stonecutter
+mt:Auto Stripper
+mt:Auto Timer
+mt:Automation Science Pack
+mt:Barrel Pump
+mt:Basic Assembler
+mt:Battery
+mt:Battery Bank
+mt:Battery Monitor
+mt:Billboard
+mt:Biter Detector
+mt:Blast Charge
+mt:Blueprinter
+mt:Boiler
+mt:Bow Turret
+mt:Burst Bow
+mt:Cargo Ejector
+mt:Cargo Pad
+mt:Cargo Rocket
+mt:Centrifuge
+mt:Chemical Science Pack
+mt:Chunk Loader
+mt:Cliff Explosive
+mt:Cold Fusion Reactor
+mt:Combustion Generator
+mt:Copper Cable
+mt:Copper Chamber
+mt:Copper Plate
+mt:Crafter
+mt:Crank Generator
+mt:Crate Manager
+mt:Crude Assembler
+mt:Crude Battery
+mt:Crusher
+mt:Deep Drill
+mt:EMP Grenade
+mt:EVA Module
+mt:Efficiency Module I
+mt:Efficiency Module II
+mt:Efficiency Module III
+mt:Electric Blast Furnace
+mt:Electric Engine Unit
+mt:Electric Furnace
+mt:Electric Smoker
+mt:Electronic Circuit
+mt:Elevator
+mt:Empty Crate
+mt:Empty Gas Canister
+mt:Engine Unit
+mt:Exoskeleton
+mt:Experience Synthesizer
+mt:Explosive
+mt:Explosive Crossbow
+mt:Express Transport Belt
+mt:Express Transport Lift
+mt:Fast Transport Belt
+mt:Fast Transport Lift
+mt:Flint Powder
+mt:Flood Light
+mt:Flying Robot Frame
+mt:Gas Canister
+mt:Gas Extractor
+mt:Geiger Counter
+mt:Geothermal Generator
+mt:Glass Prism
+mt:Glowstone Generator
+mt:Grenade
+mt:Hazmat Boots
+mt:Hazmat Chestplate
+mt:Hazmat Leggings
+mt:Hazmat Mask
+mt:Heat Exchanger
+mt:Heavy Steam Generator
+mt:Human Teleporter
+mt:Hydrogen Engine
+mt:Incinerator
+mt:Infuser
+mt:Integrated Exoskeleton
+mt:Iron Gear Wheel
+mt:Iron Plate
+mt:Item Forge
+mt:Item Teleporter
+mt:Land Mine
+mt:Laser Turret
+mt:Lightning Generator
+mt:Liquid Barrel
+mt:Liquid Junction
+mt:Liquid Pipe
+mt:Liquid Silo
+mt:Liquid Valve
+mt:Locomotive
+mt:Logistic Robot
+mt:Logistic Science Pack
+mt:Low Density Structure
+mt:Maintenance Station
+mt:Micro Battery
+mt:Military Science Pack
+mt:Mine Layer
+mt:Mob Blocker
+mt:Mobile Battery
+mt:Mobile Solar Panel
+mt:Modular Power Armor
+mt:Modular Power Armor Mk2
+mt:Module Tool
+mt:Moonlight Panel
+mt:Mover
+mt:Mover Gear
+mt:Nuclear Reactor
+mt:Observatory
+mt:Oil Refinery
+mt:Overdriver
+mt:Oxygen Mask
+mt:Oxygen Tank
+mt:Particle Collector
+mt:Personal Laser Turret
+mt:Personal Shield Generator
+mt:Petroleum Engine
+mt:Phase Beacon
+mt:Phase Relay
+mt:Phaser
+mt:Pipe Tool
+mt:Plastic Bar
+mt:Pollution Deleter
+mt:Pollution Generator
+mt:Portable Crafter
+mt:Power Breaker
+mt:Power Meter
+mt:Power Pole
+mt:Power Pylon
+mt:Power Pylon Mk2
+mt:Power Receiver
+mt:Power Sink
+mt:Power Substation
+mt:Power Transmitter
+mt:Processing Unit
+mt:Production Monitor
+mt:Production Science Pack
+mt:Productivity Module I
+mt:Productivity Module II
+mt:Productivity Module III
+mt:Provider Chest
+mt:Pump
+mt:Radiation Module
+mt:Rail Gun
+mt:Railgun Round
+mt:Recycler
+mt:Redstone Emitter
+mt:Reinforced Turbine Blade
+mt:Repair Pack
+mt:Requester Chest
+mt:Research Lab
+mt:Roboport
+mt:Rocket Fuel
+mt:Rocket Parts
+mt:Rocket Silo
+mt:SAM Missile
+mt:SAM Site
+mt:Seismic Charge
+mt:Ship Core
+mt:Sifter
+mt:Smoothstone
+mt:Solar Mirror
+mt:Solar Panel
+mt:Solid Fuel
+mt:Space Science Pack
+mt:Space Suit
+mt:Spare Parts
+mt:Speed Module I
+mt:Speed Module II
+mt:Speed Module III
+mt:Splitter
+mt:Steam Engine
+mt:Steel Plate
+mt:Sulfur
+mt:Thermoelectric Plate
+mt:Thermometer
+mt:Thruster
+mt:Tidal Generator
+mt:Tidal Kite
+mt:Trade Beacon
+mt:Train Station
+mt:Transport Belt
+mt:Transport Lift
+mt:Tunnel Pickaxe
+mt:Turbo Transport Belt
+mt:Turbo Transport Lift
+mt:Turret Controller
+mt:Uranium 235
+mt:Uranium 238
+mt:Uranium Fuel Cell
+mt:Uranium Ore
+mt:Used Uranium Fuel Cell
+mt:Utility Science Pack
+mt:Wind Turbine
+mt:Wire Tool

@@ -1,0 +1,291 @@
+# Group filters that MinetorioGroups adds to Minetorio's movers.
+# Changes need a server restart. What each group is for: GROUPS.md in the plugin's repository.
+#
+# Entries are Minecraft item names, or "mt:" plus a Minetorio item's name. * matches anything.
+# Every item ends up in exactly one group. If several entries match an item, an exact entry wins,
+# then the pattern with the most letters. So "*_CONCRETE_POWDER" beats "*_POWDER". If it's still a
+# tie, the group listed first gets the item and the log says so.
+#
+# DON'T rename or remove a group that movers already use. Movers remember only the group's name, and a
+# mover whose only filter is gone lets EVERY item through. Adding or moving items is fine.
+
+# Put in front of every group name, so searching "storage" in the filter menu lists them all and
+# they can't be mixed up with Minetorio's own groups, which overlap. Changing this renames every group!
+name-prefix: "Storage: "
+
+groups:
+
+  # Stone and earth: mined in bulk, so each group is one rock and its cut shapes.
+  Cobblestone: [COBBLESTONE, COBBLESTONE_*, MOSSY_COBBLESTONE*]
+  Cobbled Deepslate: [COBBLED_DEEPSLATE*]
+  Stone: [STONE, STONE_SLAB, STONE_STAIRS, SMOOTH_STONE, SMOOTH_STONE_SLAB]
+  Stone Bricks: [STONE_BRICK*, MOSSY_STONE_BRICK*, CRACKED_STONE_BRICKS, CHISELED_STONE_BRICKS]
+  Deepslate:
+    [DEEPSLATE, DEEPSLATE_BRICK*, DEEPSLATE_TILE*, POLISHED_DEEPSLATE*, CRACKED_DEEPSLATE*,
+     CHISELED_DEEPSLATE]
+  Granite: [GRANITE*, POLISHED_GRANITE*]
+  Diorite: [DIORITE*, POLISHED_DIORITE*]
+  Andesite: [ANDESITE*, POLISHED_ANDESITE*]
+  Tuff: [TUFF*, POLISHED_TUFF*, CHISELED_TUFF*]
+  Calcite & Dripstone: [CALCITE, DRIPSTONE_BLOCK, POINTED_DRIPSTONE]
+  Amethyst: [AMETHYST_SHARD, AMETHYST_BLOCK, AMETHYST_CLUSTER, "*_AMETHYST_BUD"]
+  Cinnabar: ["*CINNABAR*"]
+  Sulfur Rock: [SULFUR, SULFUR_*, POLISHED_SULFUR*, CHISELED_SULFUR, POTENT_SULFUR]
+  Dirt: [DIRT, COARSE_DIRT, ROOTED_DIRT, GRASS_BLOCK, PODZOL, MYCELIUM]
+  Mud: [MUD, PACKED_MUD, MUD_BRICK*, MUDDY_MANGROVE_ROOTS]
+  Gravel & Flint: [GRAVEL, FLINT]
+  Sand: [SAND, RED_SAND]
+  Sandstone: ["*SANDSTONE*"]
+  Clay & Bricks: [CLAY, CLAY_BALL, BRICK, BRICKS, BRICK_*]
+  Snow & Ice: [SNOW, SNOW_BLOCK, SNOWBALL, ICE, PACKED_ICE, BLUE_ICE]
+  Obsidian: [OBSIDIAN, CRYING_OBSIDIAN]
+
+  # Ores and metals: split per metal, because iron and copper dominate a Minetorio factory.
+  Raw Iron: [RAW_IRON, RAW_IRON_BLOCK]
+  Raw Copper: [RAW_COPPER, RAW_COPPER_BLOCK]
+  Raw Gold: [RAW_GOLD, RAW_GOLD_BLOCK]
+  Ore Blocks: ["*_ORE"]
+  Iron: [IRON_INGOT, IRON_NUGGET, IRON_BLOCK]
+  Copper: [COPPER_INGOT, COPPER_NUGGET, COPPER_BLOCK]
+  Gold: [GOLD_INGOT, GOLD_NUGGET, GOLD_BLOCK]
+  Netherite: [NETHERITE_INGOT, NETHERITE_SCRAP, NETHERITE_BLOCK, ANCIENT_DEBRIS]
+  Coal: [COAL, CHARCOAL, COAL_BLOCK]
+  Redstone: [REDSTONE, REDSTONE_BLOCK]
+  Lapis: [LAPIS_LAZULI, LAPIS_BLOCK]
+  Diamonds & Emeralds: [DIAMOND, DIAMOND_BLOCK, EMERALD, EMERALD_BLOCK]
+  Quartz: [QUARTZ, QUARTZ_*, SMOOTH_QUARTZ*, CHISELED_QUARTZ_BLOCK]
+
+  # Nether and End.
+  Netherrack: [NETHERRACK, CRIMSON_NYLIUM, WARPED_NYLIUM, MAGMA_BLOCK]
+  Nether Bricks: [NETHER_BRICK*, RED_NETHER_BRICK*, CHISELED_NETHER_BRICKS, CRACKED_NETHER_BRICKS]
+  Soul Sand & Soil: [SOUL_SAND, SOUL_SOIL]
+  Basalt: [BASALT, POLISHED_BASALT, SMOOTH_BASALT]
+  Blackstone:
+    [BLACKSTONE*, POLISHED_BLACKSTONE*, GILDED_BLACKSTONE, CHISELED_POLISHED_BLACKSTONE,
+     CRACKED_POLISHED_BLACKSTONE_BRICKS]
+  Glowstone: [GLOWSTONE, GLOWSTONE_DUST]
+  Nether Plants:
+    [CRIMSON_FUNGUS, WARPED_FUNGUS, CRIMSON_ROOTS, WARPED_ROOTS, NETHER_SPROUTS, TWISTING_VINES,
+     WEEPING_VINES, NETHER_WART_BLOCK, WARPED_WART_BLOCK]
+  End Stone: [END_STONE*]
+  Purpur & Chorus: [PURPUR_*, CHORUS_FRUIT, POPPED_CHORUS_FRUIT, CHORUS_FLOWER]
+
+  # Wood: logs per tree, since players farm a few kinds heavily; made-on-demand parts together.
+  Oak Logs: [OAK_LOG, OAK_WOOD, STRIPPED_OAK_LOG, STRIPPED_OAK_WOOD]
+  Spruce Logs: [SPRUCE_LOG, SPRUCE_WOOD, STRIPPED_SPRUCE_LOG, STRIPPED_SPRUCE_WOOD]
+  Birch Logs: [BIRCH_LOG, BIRCH_WOOD, STRIPPED_BIRCH_LOG, STRIPPED_BIRCH_WOOD]
+  Jungle Logs: [JUNGLE_LOG, JUNGLE_WOOD, STRIPPED_JUNGLE_LOG, STRIPPED_JUNGLE_WOOD]
+  Acacia Logs: [ACACIA_LOG, ACACIA_WOOD, STRIPPED_ACACIA_LOG, STRIPPED_ACACIA_WOOD]
+  Dark Oak Logs: [DARK_OAK_LOG, DARK_OAK_WOOD, STRIPPED_DARK_OAK_LOG, STRIPPED_DARK_OAK_WOOD]
+  Mangrove Logs: [MANGROVE_LOG, MANGROVE_WOOD, STRIPPED_MANGROVE_LOG, STRIPPED_MANGROVE_WOOD, MANGROVE_ROOTS]
+  Cherry Logs: [CHERRY_LOG, CHERRY_WOOD, STRIPPED_CHERRY_LOG, STRIPPED_CHERRY_WOOD]
+  Pale Oak Logs: [PALE_OAK_LOG, PALE_OAK_WOOD, STRIPPED_PALE_OAK_LOG, STRIPPED_PALE_OAK_WOOD]
+  Poplar Logs: [POPLAR_LOG, POPLAR_WOOD, STRIPPED_POPLAR_LOG, STRIPPED_POPLAR_WOOD]
+  Crimson Stems: [CRIMSON_STEM, CRIMSON_HYPHAE, STRIPPED_CRIMSON_STEM, STRIPPED_CRIMSON_HYPHAE]
+  Warped Stems: [WARPED_STEM, WARPED_HYPHAE, STRIPPED_WARPED_STEM, STRIPPED_WARPED_HYPHAE]
+  Bamboo: [BAMBOO, BAMBOO_BLOCK, STRIPPED_BAMBOO_BLOCK]
+  Planks: ["*_PLANKS", BAMBOO_MOSAIC]
+  Wooden Slabs & Stairs:
+    [OAK_SLAB, OAK_STAIRS, SPRUCE_SLAB, SPRUCE_STAIRS, BIRCH_SLAB, BIRCH_STAIRS, JUNGLE_SLAB,
+     JUNGLE_STAIRS, ACACIA_SLAB, ACACIA_STAIRS, DARK_OAK_SLAB, DARK_OAK_STAIRS, MANGROVE_SLAB,
+     MANGROVE_STAIRS, CHERRY_SLAB, CHERRY_STAIRS, PALE_OAK_SLAB, PALE_OAK_STAIRS, POPLAR_SLAB,
+     POPLAR_STAIRS, CRIMSON_SLAB, CRIMSON_STAIRS, WARPED_SLAB, WARPED_STAIRS, BAMBOO_SLAB,
+     BAMBOO_STAIRS, BAMBOO_MOSAIC_SLAB, BAMBOO_MOSAIC_STAIRS]
+  Wooden Fences & Gates:
+    [OAK_FENCE, SPRUCE_FENCE, BIRCH_FENCE, JUNGLE_FENCE, ACACIA_FENCE, DARK_OAK_FENCE, MANGROVE_FENCE,
+     CHERRY_FENCE, PALE_OAK_FENCE, POPLAR_FENCE, CRIMSON_FENCE, WARPED_FENCE, BAMBOO_FENCE,
+     "*_FENCE_GATE"]
+  Wooden Doors & Trapdoors: ["*_DOOR", "*_TRAPDOOR"]
+  Signs & Shelves: ["*_SIGN", "*_SHELF"]
+  Sticks & Ladders: [STICK, LADDER, SCAFFOLDING, BOWL]
+  Leaves: ["*_LEAVES"]
+  Saplings: ["*_SAPLING", MANGROVE_PROPAGULE, AZALEA, FLOWERING_AZALEA]
+
+  # Plants: decorative ones are rare in storage, so these groups are wide.
+  Flowers:
+    [DANDELION, GOLDEN_DANDELION, POPPY, BLUE_ORCHID, ALLIUM, AZURE_BLUET, "*_TULIP", OXEYE_DAISY,
+     CORNFLOWER, LILY_OF_THE_VALLEY, SUNFLOWER, LILAC, ROSE_BUSH, PEONY, WITHER_ROSE, TORCHFLOWER,
+     PITCHER_PLANT, SPORE_BLOSSOM, PINK_PETALS, WILDFLOWERS, "*_EYEBLOSSOM"]
+  Grass & Foliage:
+    ["*_GRASS", FERN, LARGE_FERN, DEAD_BUSH, BUSH, FIREFLY_BUSH, RED_SHRUB, LEAF_LITTER, VINE,
+     GLOW_LICHEN, HANGING_ROOTS, "*_DRIPLEAF"]
+  Moss: [MOSS_BLOCK, MOSS_CARPET, PALE_MOSS_BLOCK, PALE_MOSS_CARPET, PALE_HANGING_MOSS]
+  Mushrooms: [BROWN_MUSHROOM, RED_MUSHROOM, "*_MUSHROOM_BLOCK", MUSHROOM_STEM, SHELF_MUSHROOM]
+  Resin: [RESIN_*, CHISELED_RESIN_BRICKS, CREAKING_HEART]
+  Sculk: [SCULK, SCULK_*, CALIBRATED_SCULK_SENSOR, ECHO_SHARD]
+
+  # Crops and food: auto-farmed crops get small groups.
+  Wheat: [WHEAT, HAY_BLOCK]
+  Root Crops: [CARROT, POTATO, POISONOUS_POTATO, BEETROOT]
+  Melons & Pumpkins: [MELON, MELON_SLICE, PUMPKIN, CARVED_PUMPKIN]
+  Sugar Cane & Paper: [SUGAR_CANE, SUGAR, PAPER]
+  Cactus: [CACTUS, CACTUS_FLOWER]
+  Berries & Cocoa: [SWEET_BERRIES, GLOW_BERRIES, COCOA_BEANS]
+  Seeds: ["*_SEEDS", PITCHER_POD]
+  Raw Meat: [BEEF, PORKCHOP, CHICKEN, MUTTON, RABBIT]
+  Raw Fish: [COD, SALMON, TROPICAL_FISH, PUFFERFISH]
+  Cooked Food: [COOKED_*, BAKED_POTATO]
+  Meals & Snacks:
+    [BREAD, COOKIE, CAKE, PUMPKIN_PIE, APPLE, GOLDEN_APPLE, GOLDEN_CARROT, "*_STEW", BEETROOT_SOUP]
+
+  # Animal and mob drops: one farm's output per group.
+  Wool: ["*_WOOL"]
+  Leather & Hides: [LEATHER, RABBIT_HIDE, ARMADILLO_SCUTE, TURTLE_SCUTE]
+  Eggs & Feathers: [EGG, BROWN_EGG, BLUE_EGG, FEATHER]
+  Honey: [HONEYCOMB, HONEYCOMB_BLOCK, HONEY_BLOCK, HONEY_BOTTLE, BEEHIVE, BEE_NEST]
+  Rotten Flesh: [ROTTEN_FLESH]
+  Bones: [BONE, BONE_MEAL, BONE_BLOCK]
+  Arrows: [ARROW, SPECTRAL_ARROW, TIPPED_ARROW]
+  String & Spider Eyes: [STRING, SPIDER_EYE, COBWEB]
+  Gunpowder & Explosives: [GUNPOWDER, TNT, FIRE_CHARGE, FIREWORK_STAR, FIREWORK_ROCKET, END_CRYSTAL]
+  Slime: [SLIME_BALL, SLIME_BLOCK]
+  Ender Pearls: [ENDER_PEARL, ENDER_EYE]
+  Blaze & Breeze: [BLAZE_ROD, BLAZE_POWDER, BREEZE_ROD, WIND_CHARGE]
+
+  # Ocean.
+  Prismarine: [PRISMARINE*, DARK_PRISMARINE*, SEA_LANTERN]
+  Kelp: [KELP, DRIED_KELP, DRIED_KELP_BLOCK]
+  Coral: ["*_CORAL", "*_CORAL_BLOCK", "*_CORAL_FAN"]
+  Ocean Finds: [SEAGRASS, SEA_PICKLE, LILY_PAD, SPONGE, WET_SPONGE, NAUTILUS_SHELL, TURTLE_EGG]
+
+  # Coloured blocks: sixteen colours each, so one material per group.
+  Dyes & Ink: ["*_DYE", INK_SAC, GLOW_INK_SAC]
+  Carpets & Wool Shapes: ["*_CARPET", "*_WOOL_SLAB", "*_WOOL_STAIRS"]
+  Concrete: ["*_CONCRETE", "*_CONCRETE_SLAB", "*_CONCRETE_STAIRS"]
+  Concrete Powder: ["*_CONCRETE_POWDER"]
+  Terracotta: [TERRACOTTA, "*_TERRACOTTA"]
+  Glazed Terracotta: ["*_GLAZED_TERRACOTTA"]
+  Glass: [GLASS, GLASS_PANE, TINTED_GLASS]
+  Stained Glass: ["*_STAINED_GLASS", "*_STAINED_GLASS_PANE"]
+  Beds & Cushions: ["*_BED", "*_CUSHION"]
+  Banners: ["*_BANNER", "*_BANNER_PATTERN"]
+  Candles: [CANDLE, "*_CANDLE"]
+
+  # Crafted blocks.
+  Copper Blocks: ["*_COPPER", "*CUT_COPPER*", WAXED_COPPER_BLOCK]
+  Metal Fittings:
+    ["*COPPER_GRATE", "*COPPER_BULB", "*COPPER_DOOR", "*COPPER_TRAPDOOR", "*COPPER_BARS",
+     "*COPPER_CHAIN", "*COPPER_GOLEM_STATUE", "*LIGHTNING_ROD", IRON_BARS, IRON_CHAIN, IRON_DOOR,
+     IRON_TRAPDOOR]
+  Lights:
+    [TORCH, SOUL_TORCH, COPPER_TORCH, LANTERN, SOUL_LANTERN, "*COPPER_LANTERN", CAMPFIRE, SOUL_CAMPFIRE,
+     END_ROD, JACK_O_LANTERN, SHROOMLIGHT, "*_FROGLIGHT"]
+  Redstone Parts:
+    [REDSTONE_TORCH, REPEATER, COMPARATOR, OBSERVER, PISTON, STICKY_PISTON, HOPPER, DROPPER, DISPENSER,
+     CRAFTER, LEVER, TRIPWIRE_HOOK, DAYLIGHT_DETECTOR, TARGET, NOTE_BLOCK, REDSTONE_LAMP]
+  Buttons & Pressure Plates:
+    ["*_BUTTON", "*_PRESSURE_PLATE", POLISHED_BLACKSTONE_BUTTON, POLISHED_BLACKSTONE_PRESSURE_PLATE]
+  Rails & Minecarts: [RAIL, "*_RAIL", MINECART, "*_MINECART"]
+  Boats: ["*_BOAT", "*_RAFT"]
+  Workstations:
+    [CRAFTING_TABLE, FURNACE, BLAST_FURNACE, SMOKER, STONECUTTER, SMITHING_TABLE, CARTOGRAPHY_TABLE,
+     FLETCHING_TABLE, LOOM, GRINDSTONE, ANVIL, "*_ANVIL", ENCHANTING_TABLE, BREWING_STAND, CAULDRON,
+     COMPOSTER, LECTERN, BELL, LODESTONE, RESPAWN_ANCHOR]
+  Chests & Barrels: [CHEST, TRAPPED_CHEST, ENDER_CHEST, BARREL, COPPER_CHEST, "*_COPPER_CHEST"]
+  Shulker Boxes & Bundles: [SHULKER_SHELL, SHULKER_BOX, "*_SHULKER_BOX", BUNDLE, "*_BUNDLE"]
+  Decorations:
+    [PAINTING, ITEM_FRAME, GLOW_ITEM_FRAME, FLOWER_POT, ARMOR_STAND, DECORATED_POT, "*_HEAD", "*_SKULL"]
+  Books: [BOOK, WRITABLE_BOOK, WRITTEN_BOOK, BOOKSHELF, CHISELED_BOOKSHELF]
+
+  # Gear: mostly unstackable, so one kind per group.
+  Pickaxes: ["*_PICKAXE"]
+  Axes: ["*_AXE"]
+  Shovels: ["*_SHOVEL"]
+  Hoes: ["*_HOE"]
+  Swords & Spears: ["*_SWORD", "*_SPEAR"]
+  Bows & Special Weapons: [BOW, CROSSBOW, TRIDENT, MACE, SHIELD]
+  Helmets: ["*_HELMET"]
+  Chestplates: ["*_CHESTPLATE", ELYTRA]
+  Leggings: ["*_LEGGINGS"]
+  Boots: ["*_BOOTS"]
+  Animal Gear:
+    [SADDLE, LEAD, NAME_TAG, "*_HORSE_ARMOR", "*_NAUTILUS_ARMOR", WOLF_ARMOR, "*_HARNESS",
+     CARROT_ON_A_STICK, WARPED_FUNGUS_ON_A_STICK]
+  Hand Tools: [SHEARS, FLINT_AND_STEEL, FISHING_ROD, BRUSH, SPYGLASS]
+  Buckets: [BUCKET, "*_BUCKET", SULFUR_CUBE_BUCKET]
+  Maps & Compasses: [MAP, FILLED_MAP, "*_MAP", COMPASS, RECOVERY_COMPASS, CLOCK]
+
+  # Magic and treasure.
+  Enchanted Books: [ENCHANTED_BOOK]
+  Potions & Bottles:
+    [GLASS_BOTTLE, POTION, SPLASH_POTION, LINGERING_POTION, EXPERIENCE_BOTTLE, OMINOUS_BOTTLE]
+  Brewing Ingredients:
+    [NETHER_WART, GHAST_TEAR, MAGMA_CREAM, FERMENTED_SPIDER_EYE, GLISTERING_MELON_SLICE,
+     PHANTOM_MEMBRANE, RABBIT_FOOT, DRAGON_BREATH]
+  Smithing Templates: ["*_SMITHING_TEMPLATE"]
+  Pottery Sherds: ["*_POTTERY_SHERD"]
+  Music: [MUSIC_DISC_*, DISC_FRAGMENT_5, JUKEBOX, GOAT_HORN]
+  Treasure:
+    [TOTEM_OF_UNDYING, ENCHANTED_GOLDEN_APPLE, NETHER_STAR, BEACON, HEART_OF_THE_SEA, CONDUIT,
+     HEAVY_CORE, TRIAL_KEY, OMINOUS_TRIAL_KEY, DRAGON_EGG, SNIFFER_EGG, DRIED_GHAST]
+
+  # Minetorio materials: factory intermediates, made in bulk.
+  Factory Plates: ["mt:Iron Plate", "mt:Copper Plate", "mt:Steel Plate"]
+  Circuits & Cable: ["mt:Copper Cable", "mt:Electronic Circuit", "mt:Advanced Circuit", "mt:Processing Unit"]
+  Gears & Engines:
+    ["mt:Iron Gear Wheel", "mt:Engine Unit", "mt:Electric Engine Unit", "mt:Micro Battery", "mt:Flying
+     Robot Frame"]
+  Factory Chemicals: ["mt:Plastic Bar", "mt:Sulfur", "mt:Explosive", "mt:Flint Powder", "mt:Solid Fuel"]
+  Uranium: ["mt:*Uranium*"]
+  Science Packs: ["mt:*Science Pack"]
+  Rocket & Gas Supplies:
+    ["mt:Rocket Parts", "mt:Rocket Fuel", "mt:Low Density Structure", "mt:*Canister*", "mt:Oxygen Tank"]
+
+  # Minetorio devices and gear.
+  Belts & Lifts: ["mt:*Transport Belt", "mt:*Transport Lift", "mt:Splitter", "mt:Phaser"]
+  Pipes & Liquids: ["mt:Liquid *", "mt:Pump", "mt:Barrel Pump"]
+  Movers & Robots:
+    ["mt:Mover", "mt:Mover Gear", "mt:Overdriver", "mt:Auto Collector", "mt:Provider Chest",
+     "mt:Requester Chest", "mt:Roboport", "mt:Logistic Robot", "mt:Crate Manager", "mt:Empty Crate"]
+  Transport Devices:
+    ["mt:Elevator", "mt:Item Teleporter", "mt:Human Teleporter", "mt:Train Station", "mt:Locomotive"]
+  Generators:
+    ["mt:* Generator", "mt:* Engine", "mt:* Panel", "mt:* Reactor", "mt:Boiler", "mt:Heat Exchanger",
+     "mt:Solar Mirror", "mt:Wind Turbine"]
+  Power Grid: ["mt:Battery", "mt:Battery *", "mt:Crude Battery", "mt:Power *", "mt:Region Pylon"]
+  Crafting Machines:
+    ["mt:Crafter", "mt:* Assembler", "mt:Crusher", "mt:Sifter", "mt:Infuser", "mt:Oil Refinery",
+     "mt:Centrifuge", "mt:Electric Furnace", "mt:Electric Blast Furnace", "mt:Electric Smoker", "mt:Auto
+     Cauldron", "mt:Auto Stonecutter", "mt:Auto Stripper", "mt:Copper Chamber", "mt:Recycler",
+     "mt:Research Lab", "mt:Experience Synthesizer"]
+  Farming & Mining Machines:
+    ["mt:Auto Miner", "mt:Deep Drill", "mt:Auto Breaker", "mt:Auto Placer", "mt:Auto Logger", "mt:Auto
+     Planter", "mt:Auto Harvester", "mt:Auto Breeder", "mt:Auto Butcher", "mt:Auto Milker", "mt:Auto
+     Shearer", "mt:Auto Plucker"]
+  Utility Devices:
+    ["mt:Auto Timer", "mt:Auto Duster", "mt:Air Scrubber", "mt:Billboard", "mt:Blueprinter", "mt:Chunk
+     Loader", "mt:Flood Light", "mt:Incinerator", "mt:Maintenance Station", "mt:Mob Blocker",
+     "mt:Production Monitor", "mt:Redstone Emitter", "mt:Trade Beacon", "mt:Importer", "mt:Exporter",
+     "mt:Fee Button"]
+  Space Devices:
+    ["mt:Rocket Silo", "mt:Ship Core", "mt:Atlas", "mt:Thruster", "mt:Observatory", "mt:Atmospheric
+     Controller", "mt:Gas Extractor", "mt:Asteroid Collector", "mt:Particle Collector", "mt:Cargo *",
+     "mt:Phase Relay", "mt:Phase Beacon"]
+  Device Upgrades:
+    ["mt:Speed Module*", "mt:Productivity Module*", "mt:Efficiency Module*", "mt:Glass Prism",
+     "mt:Reinforced Turbine Blade", "mt:Tidal Kite", "mt:Thermoelectric Plate", "mt:Spare Parts",
+     "mt:Advanced Spare Parts"]
+  Defense Devices:
+    ["mt:* Turret", "mt:Turret Controller", "mt:Mine Layer", "mt:Biter Detector", "mt:Artillery Device",
+     "mt:SAM Site", "mt:Rail Gun"]
+  Ammo & Charges:
+    ["mt:Artillery Shell", "mt:Artillery Beacon", "mt:SAM Missile", "mt:Railgun Round", "mt:Land Mine",
+     "mt:Grenade", "mt:EMP Grenade", "mt:Cliff Explosive", "mt:Seismic Charge", "mt:Blast Charge"]
+  Suits & Power Armor:
+    ["mt:Modular Power Armor*", "mt:Exoskeleton", "mt:Integrated Exoskeleton", "mt:Personal Shield
+     Generator", "mt:Personal *", "mt:Mobile *", "mt:EVA Module", "mt:Radiation Module", "mt:Space
+     Suit", "mt:Oxygen Mask", "mt:Hazmat *"]
+  Minetorio Tools:
+    ["mt:Wire Tool", "mt:Pipe Tool", "mt:Module Tool", "mt:Repair Pack", "mt:Thermometer", "mt:Geiger
+     Counter", "mt:Portable Crafter", "mt:Tunnel Pickaxe", "mt:Auto Bow", "mt:Burst Bow", "mt:Explosive
+     Crossbow"]
+
+# Left out on purpose: creative-only or unobtainable items, and Minetorio's debug devices.
+# An item that is in neither list is named in the log at startup.
+not-grouped:
+  [BARRIER, BEDROCK, LIGHT, STRUCTURE_BLOCK, STRUCTURE_VOID, JIGSAW, TEST_BLOCK, TEST_INSTANCE_BLOCK,
+   DEBUG_STICK, KNOWLEDGE_BOOK, COMMAND_BLOCK, CHAIN_COMMAND_BLOCK, REPEATING_COMMAND_BLOCK,
+   COMMAND_BLOCK_MINECART, SPAWNER, TRIAL_SPAWNER, VAULT, "*_SPAWN_EGG", INFESTED_*, BUDDING_AMETHYST,
+   REINFORCED_DEEPSLATE, END_PORTAL_FRAME, PETRIFIED_OAK_SLAB, FARMLAND, DIRT_PATH, CHORUS_PLANT,
+   FROGSPAWN, SUSPICIOUS_SAND, SUSPICIOUS_GRAVEL, "mt:Smoothstone", "mt:Any Concrete", "mt:Cold Fusion
+   Reactor", "mt:Pollution Generator", "mt:Pollution Deleter", "mt:Item Forge"]
