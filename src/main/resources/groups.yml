@@ -1,7 +1,8 @@
 # Group filters that MinetorioGroups adds to Minetorio's movers.
 # Changes need a server restart. What each group is for: GROUPS.md in the plugin's repository.
 #
-# Entries are Minecraft item names, or "mt:" plus a Minetorio item's name. * matches anything.
+# Entries are Minecraft item names, "mt:" plus a Minetorio item's name, "vm:" plus a ValhallaMMO item's id, or
+# "fish:<zone>/<rarity>/<name>" for a fish of EvenMoreFish. * matches anything. Built-in groups that this file lacks are added by themselves.
 # Every item ends up in exactly one group. If several entries match an item, an exact entry wins,
 # then the pattern with the most letters. So "*_CONCRETE_POWDER" beats "*_POWDER". If it's still a
 # tie, the group listed first gets the item and the log says so.
@@ -132,6 +133,22 @@ groups:
   Kelp: [KELP, DRIED_KELP, DRIED_KELP_BLOCK]
   Coral: ["*_CORAL", "*_CORAL_BLOCK", "*_CORAL_FAN"]
   Ocean Finds: [SEAGRASS, SEA_PICKLE, LILY_PAD, SPONGE, WET_SPONGE, NAUTILUS_SHELL, TURTLE_EGG]
+
+  # Fish from fishing (EvenMoreFish), by habitat. The biggest habitats are split: common and uncommon, and the rest.
+  Lake Fish: ["fish:lakes/common/*", "fish:lakes/uncommon/*"]
+  Rare Lake Fish: ["fish:lakes/*"]
+  Sea Fish: ["fish:sea/common/*", "fish:sea/uncommon/*"]
+  Rare Sea Fish: ["fish:sea/*"]
+  Cave Fish: ["fish:caves/common/*", "fish:caves/uncommon/*"]
+  Rare Cave Fish: ["fish:caves/*"]
+  Lava Fish:
+    ["fish:lava/common/*", "fish:lava/uncommon/*", "fish:fire_kingdom/common/*", "fish:fire_kingdom/uncommon/*"]
+  Rare Lava Fish: ["fish:lava/*", "fish:fire_kingdom/*"]
+  Sky Fish: ["fish:sky/*"]
+  Abyss Fish: ["fish:abyss/*"]
+  End Fish: ["fish:end/*"]
+  City Fish: ["fish:abandoned_city/*", "fish:skyscrapers/*"]
+  Candy & Anywhere Fish: ["fish:*"]
 
   # Coloured blocks: sixteen colours each, so one material per group.
   Dyes & Ink: ["*_DYE", INK_SAC, GLOW_INK_SAC]
@@ -264,6 +281,44 @@ groups:
     ["mt:Wire Tool", "mt:Pipe Tool", "mt:Module Tool", "mt:Repair Pack", "mt:Thermometer", "mt:Geiger
      Counter", "mt:Portable Crafter", "mt:Tunnel Pickaxe", "mt:Auto Bow", "mt:Burst Bow", "mt:Explosive
      Crossbow"]
+
+# These may share items with the groups above, but not with each other. They sort gear by material instead of by
+# kind: use one way or the other in a storage, not both. "vm:" is a ValhallaMMO item, such as vm:iron_dagger.
+overlapping-groups:
+  Mob Loot Gear:
+    [IRON_PICKAXE, IRON_AXE, IRON_SHOVEL, IRON_HOE, IRON_SWORD, IRON_SPEAR, IRON_HELMET, IRON_CHESTPLATE,
+     IRON_LEGGINGS, IRON_BOOTS, GOLDEN_PICKAXE, GOLDEN_AXE, GOLDEN_SHOVEL, GOLDEN_HOE, GOLDEN_SWORD,
+     GOLDEN_SPEAR, GOLDEN_HELMET, GOLDEN_CHESTPLATE, GOLDEN_LEGGINGS, GOLDEN_BOOTS, COPPER_PICKAXE,
+     COPPER_AXE, COPPER_SHOVEL, COPPER_HOE, COPPER_SWORD, COPPER_SPEAR, COPPER_HELMET, COPPER_CHESTPLATE,
+     COPPER_LEGGINGS, COPPER_BOOTS, CHAINMAIL_HELMET, CHAINMAIL_CHESTPLATE, CHAINMAIL_LEGGINGS,
+     CHAINMAIL_BOOTS, "vm:iron_dagger", "vm:iron_mace", "vm:iron_rapier", "vm:iron_warhammer",
+     "vm:iron_spear", "vm:iron_greataxe", "vm:iron_knuckles", "vm:golden_dagger", "vm:golden_mace",
+     "vm:golden_rapier", "vm:golden_warhammer", "vm:golden_spear", "vm:golden_greataxe", "vm:golden_knuckles",
+     "vm:copper_dagger", "vm:copper_mace", "vm:copper_rapier", "vm:copper_warhammer", "vm:copper_spear",
+     "vm:copper_greataxe"]
+  Diamond & Netherite Tools:
+    [DIAMOND_PICKAXE, DIAMOND_AXE, DIAMOND_SHOVEL, DIAMOND_HOE, NETHERITE_PICKAXE, NETHERITE_AXE,
+     NETHERITE_SHOVEL, NETHERITE_HOE]
+  Diamond & Netherite Weapons:
+    [DIAMOND_SWORD, DIAMOND_SPEAR, NETHERITE_SWORD, NETHERITE_SPEAR, TRIDENT, MACE, "vm:diamond_dagger",
+     "vm:diamond_mace", "vm:diamond_rapier", "vm:diamond_warhammer", "vm:diamond_spear",
+     "vm:diamond_greataxe", "vm:diamond_knuckles", "vm:netherite_dagger", "vm:netherite_mace",
+     "vm:netherite_rapier", "vm:netherite_warhammer", "vm:netherite_spear", "vm:netherite_greataxe",
+     "vm:netherite_knuckles"]
+  Diamond & Netherite Armor:
+    [DIAMOND_HELMET, DIAMOND_CHESTPLATE, DIAMOND_LEGGINGS, DIAMOND_BOOTS, NETHERITE_HELMET,
+     NETHERITE_CHESTPLATE, NETHERITE_LEGGINGS, NETHERITE_BOOTS, TURTLE_HELMET]
+  Royal & Rare Gear:
+    ["vm:royal_*", "vm:assassin_helmet", "vm:assassin_chestplate", "vm:assassin_leggings",
+     "vm:assassin_boots", "vm:turtle_helmet", "vm:turtle_chestplate", "vm:turtle_leggings", "vm:turtle_boots",
+     "vm:cleaver"]
+  Leather, Wood & Stone Gear:
+    [LEATHER_HELMET, LEATHER_CHESTPLATE, LEATHER_LEGGINGS, LEATHER_BOOTS, WOODEN_PICKAXE, WOODEN_AXE,
+     WOODEN_SHOVEL, WOODEN_HOE, WOODEN_SWORD, WOODEN_SPEAR, STONE_PICKAXE, STONE_AXE, STONE_SHOVEL, STONE_HOE,
+     STONE_SWORD, STONE_SPEAR, "vm:wooden_dagger", "vm:wooden_mace", "vm:wooden_rapier",
+     "vm:wooden_warhammer", "vm:wooden_spear", "vm:wooden_greataxe", "vm:wooden_knuckles", "vm:stone_dagger",
+     "vm:stone_mace", "vm:stone_rapier", "vm:stone_warhammer", "vm:stone_spear", "vm:stone_greataxe",
+     "vm:stone_knuckles"]
 
 # Items that get no group. An item that is in neither list is named in the log at startup.
 not-grouped:

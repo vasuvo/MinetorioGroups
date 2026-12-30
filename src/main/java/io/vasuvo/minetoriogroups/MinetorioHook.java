@@ -61,7 +61,16 @@ final class MinetorioHook {
         List<ItemStack> icons = new ArrayList<>(added);
         added.clear();
         pickerItems.addAll(Math.min(ownGroups, pickerItems.size()), icons);
+        rebuildMoverFilters();
+    }
 
+    /** Swaps the items of groups added before. Their icons in the filter picker keep the first item list. */
+    void replaceGroups(Map<String, List<ItemStack>> groups) throws ReflectiveOperationException {
+        groups.forEach((name, items) -> filterGroups.put(name, new ArrayList<>(items)));
+        rebuildMoverFilters();
+    }
+
+    private void rebuildMoverFilters() throws ReflectiveOperationException {
         // A mover that already built its filter list before now would treat our groups as "no filter".
         // Null makes it rebuild the list. Minetorio's own clearCache() leaves this field alone.
         for (Object mover : (List<?>) getMovers.invoke(null)) {

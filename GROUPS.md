@@ -1,7 +1,8 @@
 # Storage groups
 
-MinetorioGroups adds these 148 group filters to Minetorio's movers. They are made for an automatic
-storage system: give each storage location its own group, or a few. An item is never in two of them.
+MinetorioGroups adds these 167 group filters to Minetorio's movers. They are made for an automatic
+storage system: give each storage location its own group, or a few. An item is never in two of them, except gear, which is grouped
+both by kind and [by material](#gear-by-material).
 
 In a mover's filter menu they're called "Storage: Cobblestone", "Storage: Stone" and so on. Set the
 Lookup to `storage` to see only these.
@@ -172,6 +173,29 @@ One farm's output per group.
 | **Coral** | 30 | All living and dead coral, fans and blocks. |
 | **Ocean Finds** | 7 | Seagrass, sea pickles, lily pads, sponges, nautilus shells and turtle eggs. Small amounts of everything else from the water. |
 
+## Fish
+
+What players catch with EvenMoreFish on ATDisc, by habitat as in the Angler's Journal. Shiny fish are with the normal ones.
+
+| Group | Items | What's in it |
+| :--- | :--- | :--- |
+| **Lake Fish** | 20 | Lakes and rivers: common and uncommon. |
+| **Rare Lake Fish** | 14 | Lakes and rivers: rare and epic. |
+| **Sea Fish** | 10 | Common and uncommon. |
+| **Rare Sea Fish** | 17 | Rare, epic and legendary. |
+| **Cave Fish** | 16 | Common and uncommon. |
+| **Rare Cave Fish** | 10 | Rare, epic and legendary. |
+| **Lava Fish** | 9 | Nether and Fire Kingdom lava: common and uncommon. |
+| **Rare Lava Fish** | 19 | Nether and Fire Kingdom lava: rare, epic and legendary. |
+| **Sky Fish** | 10 | |
+| **Abyss Fish** | 13 | |
+| **End Fish** | 13 | |
+| **City Fish** | 9 | Abandoned cities and skyscrapers. |
+| **Candy & Anywhere Fish** | 6 | The Candy Kingdom's fish, those that bite in any water, and any new fish no other group has. |
+
+- The four vanilla fish are here when they were caught. The same fish from a mob or a bucket is in **Raw Fish**.
+- Fish caught before an update that changed their description don't match any more.
+
 ## Coloured blocks
 
 Sixteen colours each, so one material per group.
@@ -273,6 +297,23 @@ Factory intermediates, made in bulk.
 | **Ammo & Charges** | 10 | Shells, missiles, grenades, mines and charges: anything used up by being fired or blown up. |
 | **Suits & Power Armor** | 16 | Power armor and its chips, hazmat, space suit and oxygen mask. |
 | **Minetorio Tools** | 11 | Wire, pipe and module tools, meters, special bows and the tunnel pickaxe. |
+
+## Gear by material
+
+The same gear as in [Gear](#gear), but by material, plus ValhallaMMO's weapons (daggers, rapiers, warhammers ...). These are the only groups that
+share items with others, so use one way or the other in a storage. Elytra, shields, bows and crossbows are single filters.
+
+| Group | Items | What's in it |
+| :--- | ---: | :--- |
+| **Mob Loot Gear** | 54 | Iron, gold, copper and chainmail tools, weapons and armor: smelts to nuggets. |
+| **Diamond & Netherite Tools** | 8 |  |
+| **Diamond & Netherite Weapons** | 20 | With tridents and maces. |
+| **Diamond & Netherite Armor** | 9 | With turtle shells. |
+| **Royal & Rare Gear** | 43 | Royal diamond and netherite gear, the assassin and turtle sets and the cleaver. |
+| **Leather, Wood & Stone Gear** | 30 |  |
+
+Plain gear matches, worn or not. Enchanted, renamed or crafted-to-a-quality gear doesn't, which goes for most ValhallaMMO weapons.
+Their plain versions are in these groups all the same, for movers that compare less strictly.
 
 ## Add these directly
 

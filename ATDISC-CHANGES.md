@@ -12,7 +12,26 @@ everything this plugin reaches into is still there. How it works: `plugins/MODIF
 - **Why:** Minetorio's own groups overlap, which makes them hard to use for automatic storage.
 - **Since:** 1.0.0 (26083df)
 - **Status:** active
-- **When updating:** Check `Added 148 group filters` in the log, and add new Minetorio items to `groups.yml`. A mover whose only filter is gone moves every item.
+- **When updating:** Check `Added 167 group filters` (148 before 1.1.0) in the log, and add new Minetorio items to `groups.yml`. A mover whose only filter is gone moves every item.
+
+## C2: 13 fish groups
+
+- **What:** Groups for the fish that players catch with our EvenMoreFish, by habitat and rarity. New built-in groups now reach a server whose
+  `groups.yml` is older, and a group that would be empty matches nothing instead of letting movers pass everything.
+- **Why:** One filter per chest instead of 166 single ones in the storage layout (user, 2026-12-30).
+- **Since:** 1.1.0
+- **Status:** active
+- **When updating:** Uses `AtdiscFishing` and `EMFPluginReloadEvent` of our EvenMoreFish. A new fish zone lands in "Candy & Anywhere Fish" until it
+  gets an entry.
+
+## C3: 6 groups for gear by material
+
+- **What:** Tools, weapons and armor by material, with ValhallaMMO's weapons and rare gear. They overlap with the groups by kind (Pickaxes, Helmets
+  ...), which stay because movers may use them.
+- **Why:** The gear chests of the storage layout needed up to 54 single filters (user, 2026-12-30).
+- **Since:** 1.1.0
+- **Status:** active
+- **When updating:** Uses ValhallaMMO's `CustomItemRegistry`, `CustomRecipeRegistry`, `ItemBuilder`, `ModifierContext` and `DynamicItemModifier`.
 
 ## Updates from the author
 

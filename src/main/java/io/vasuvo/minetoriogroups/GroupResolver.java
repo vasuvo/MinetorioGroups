@@ -13,7 +13,8 @@ import java.util.regex.Pattern;
  * Assigns item ids to groups so that no id ever lands in two groups.
  *
  * <p>An id is a material name ({@code COBBLESTONE}) or {@code mt:} plus a Minetorio item name
- * ({@code mt:Copper Plate}). Group entries are ids, or patterns where {@code *} matches anything.
+ * ({@code mt:Copper Plate}), a fish (see {@link FishItems#load}) or a ValhallaMMO item
+ * (see {@link ValhallaItems#list}). Group entries are ids, or patterns where {@code *} matches anything.
  * When several entries match an id, an exact entry wins, then the pattern with the most literal
  * characters. A remaining tie goes to the group listed first and is reported as a conflict.
  */

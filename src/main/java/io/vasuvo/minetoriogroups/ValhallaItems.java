@@ -1,0 +1,73 @@
+package io.vasuvo.minetoriogroups;
+
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.regex.Pattern;
+import org.bukkit.inventory.ItemStack;
+import org.bukkit.plugin.Plugin;
+
+/** ValhallaMMO's own items, read by reflection from its item and recipe registries. */
+final class ValhallaItems {
+
+    static final String PREFIX = "vm:";
+    private static final String ROOT = "me.athlaeos.valhallammo.";
+    /** Loot versions of an item, whose stats grow with the player: the same thing for a group. */
+    private static final Pattern LOOT_VERSION = Pattern.compile("_scaling(_with_skill)?$");
+
+    interface Source {
+        ItemStack get() throws ReflectiveOperationException;
+    }
+
+    private ValhallaItems() {}
+
+    static String id(String valhallaId) {
+        return PREFIX + LOOT_VERSION.matcher(valhallaId).replaceFirst("");
+    }
+
+    /**
+     * Every item by id, such as {@code vm:iron_dagger}: ValhallaMMO's custom items and, for things that only
+     * exist as a recipe, what a crafting recipe called {@code craft_...} makes. Items are made only when asked for.
+     */
+    static Map<String, List<Source>> list(Plugin valhalla) throws ReflectiveOperationException {
+        ClassLoader loader = valhalla.getClass().getClassLoader();
+        Map<String, List<Source>> items = new LinkedHashMap<>();
+
+        Class<?> registry = Class.forName(ROOT + "item.CustomItemRegistry", true, loader);
+        var processed = registry.getMethod("getProcessedItem", String.class);
+        for (Object key : ((Map<?, ?>) registry.getMethod("getItems").invoke(null)).keySet()) {
+            items.computeIfAbsent(id((String) key), id -> new ArrayList<>())
+                .add(() -> (ItemStack) processed.invoke(null, key));
+        }
+
+        Class<?> recipes = Class.forName(ROOT + "crafting.CustomRecipeRegistry", true, loader);
+        for (Map.Entry<?, ?> recipe : ((Map<?, ?>) recipes.getMethod("getGridRecipes").invoke(null)).entrySet()) {
+            String name = (String) recipe.getKey();
+            if (name.startsWith("craft_")) {
+                items.computeIfAbsent(id(name.substring("craft_".length())),
+                    id -> List.of(() -> crafted(loader, recipe.getValue())));
+            }
+        }
+        return items;
+    }
+
+    private static ItemStack crafted(ClassLoader loader, Object recipe) throws ReflectiveOperationException {
+        Class<?> builderClass = Class.forName(ROOT + "item.ItemBuilder", true, loader);
+        Class<?> contextClass = Class.forName(ROOT + "crafting.dynamicitemmodifiers.ModifierContext", true, loader);
+        Object result = recipe.getClass().getMethod("getResult").invoke(recipe);
+        Object builder = builderClass.getConstructor(ItemStack.class).newInstance(((ItemStack) result).clone());
+        Object contextBuilder = contextClass.getMethod("builder", builderClass).invoke(null, builder);
+        Object context = contextBuilder.getClass().getMethod("get").invoke(contextBuilder);
+        Class<?> modifierClass = Class.forName(ROOT + "crafting.dynamicitemmodifiers.DynamicItemModifier", true, loader);
+        List<Object> modifiers = new ArrayList<>();
+        for (Object modifier : (List<?>) recipe.getClass().getMethod("getModifiers").invoke(recipe)) {
+            // One that needs a player, such as quality by skill, would stop the item half finished.
+            if (!(boolean) modifierClass.getMethod("requiresPlayer").invoke(modifier)) {
+                modifiers.add(modifier);
+            }
+        }
+        modifierClass.getMethod("modify", contextClass, List.class).invoke(null, context, modifiers);
+        return (ItemStack) builderClass.getMethod("get").invoke(builder);
+    }
+}

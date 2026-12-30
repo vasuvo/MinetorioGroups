@@ -1,0 +1,166 @@
+fish:lakes/common/Yellow Perch
+fish:lakes/common/Rainbow Trout
+fish:lakes/common/Brook Trout
+fish:lakes/common/Largemouth Bass
+fish:lakes/common/Smallmouth Bass
+fish:lakes/common/Black Crappie
+fish:lakes/common/White Crappie
+fish:lakes/common/Bluegill
+fish:lakes/common/Carp
+fish:lakes/common/Pike
+fish:sea/common/Mackerel
+fish:sea/common/Red Snapper
+fish:sea/common/Ocean Perch
+fish:sea/common/Flounder
+fish:sea/common/Snook
+fish:sea/common/Anchovy
+fish:sea/common/Tuna
+fish:sea/common/Dog Fish
+fish:caves/common/Cave Eel
+fish:caves/common/Cave Crawler
+fish:caves/common/Stone Rockfish
+fish:caves/common/Deep Grouper
+fish:caves/common/Shadow Snapper
+fish:caves/common/Lanternfish
+fish:lava/common/Magma Mackerel
+fish:lava/common/Ember Koi
+fish:lava/common/Ash Perch
+fish:lava/common/Lava Lamprey
+fish:lava/common/Bonefish
+fish:abyss/common/Sleepy Carp
+fish:abyss/common/Bedrock Bug
+fish:abyss/common/Incandescent Larva
+fish:end/common/Enderfin
+fish:end/common/Pale Clubfish
+fish:end/common/Amber Rockfish
+fish:sky/common/Flying Fish
+fish:sky/common/Sky Koi
+fish:sea/common/Pufferfish
+fish:candy_kingdom/common/Sweetish Fish
+fish:any_water/common/Magic Carp
+fish:any_water/common/Shiny Magic Carp
+fish:abandoned_city/common/Sewer Catfish
+fish:lakes/common/Ice Cod
+fish:lakes/uncommon/Catfish
+fish:lakes/uncommon/Walleye
+fish:lakes/uncommon/Guppy
+fish:lakes/uncommon/Swamp Plaice
+fish:lakes/uncommon/Yeti Crab
+fish:sea/uncommon/Angelfish
+fish:caves/uncommon/Glowfish
+fish:caves/uncommon/Angler Fish
+fish:caves/uncommon/Iron Tetra
+fish:caves/uncommon/Shiny Iron Tetra
+fish:caves/uncommon/Crystal Shrimp
+fish:caves/uncommon/Shiny Crystal Shrimp
+fish:caves/uncommon/Lapis Lanternfish
+fish:caves/uncommon/Shiny Lapis Lanternfish
+fish:caves/uncommon/Dripstone Darter
+fish:caves/uncommon/Tripodfish
+fish:lava/uncommon/Obsidian Pike
+fish:lava/uncommon/Volcano Tuna
+fish:lava/uncommon/Quartz Fish
+fish:fire_kingdom/uncommon/Flame Squat Lobster
+fish:abyss/uncommon/Abyss Angler
+fish:abyss/uncommon/Blue Neonfish
+fish:abyss/uncommon/Deep Blue
+fish:abyss/uncommon/Judgment Fish
+fish:end/uncommon/Chorus Cod
+fish:end/uncommon/Ender Glider
+fish:end/uncommon/Endergazer
+fish:end/uncommon/Violet Carp
+fish:sky/uncommon/Flarefin Koi
+fish:sky/uncommon/Windbass
+fish:any_water/uncommon/Flopper
+fish:any_water/uncommon/Shiny Flopper
+fish:lakes/uncommon/Zombie Fish
+fish:lakes/uncommon/Shiny Zombie Fish
+fish:abandoned_city/uncommon/Jewelback
+fish:abandoned_city/uncommon/Deformed Carp
+fish:skyscrapers/uncommon/Thunderfin
+fish:lakes/uncommon/Flowerfish
+fish:lakes/uncommon/Solarfish
+fish:lakes/rare/Sturgeon
+fish:lakes/rare/Arapaima
+fish:lakes/rare/Slimy Salmon
+fish:lakes/rare/Blossom Bass
+fish:lakes/rare/Frostbite Flounder
+fish:lakes/rare/Mirage Catfish
+fish:lakes/rare/Sand Tiger Shark
+fish:lakes/rare/Spore Stalker
+fish:lakes/rare/Shiny Spore Stalker
+fish:sea/rare/Mahi-Mahi
+fish:sea/rare/Rainbow Jelly
+fish:sea/rare/Manta Ray
+fish:sea/rare/Sailfish
+fish:sea/rare/Swordfish
+fish:caves/rare/Gilded Minnow
+fish:caves/rare/Shiny Gilded Minnow
+fish:caves/rare/Crystalline Carp
+fish:caves/rare/Luminescent Jellyfish
+fish:caves/rare/Bedrock Tetra
+fish:lava/rare/Inferno Guppy
+fish:lava/rare/Crimson Fangjaw
+fish:lava/rare/Shiny Crimson Fangjaw
+fish:lava/rare/Warped Guppy
+fish:lava/rare/Shiny Warped Guppy
+fish:lava/rare/Soulscale
+fish:lava/rare/Shiny Soulscale
+fish:lava/rare/Witherfin
+fish:lava/rare/Shiny Witherfin
+fish:lava/rare/Soulsucker
+fish:lava/rare/Wither Bonefish
+fish:fire_kingdom/rare/Steam Flying Fish
+fish:fire_kingdom/rare/Blazefish
+fish:abyss/rare/Nephrosilu
+fish:abyss/rare/Pentapus
+fish:abyss/rare/Vengeance
+fish:abandoned_city/rare/Radgill
+fish:end/rare/Elytrout
+fish:end/rare/Shiny Elytrout
+fish:end/rare/Flying Dutchmans Sock
+fish:sky/rare/Cosmic Cod
+fish:sky/rare/Phantaray
+fish:sea/rare/Pufferfish
+fish:sea/rare/Cod
+fish:lakes/rare/Salmon
+fish:sea/rare/Tropical Fish
+fish:candy_kingdom/rare/Red 40
+fish:abandoned_city/rare/Ratfish
+fish:skyscrapers/rare/Radiant Guppy
+fish:lakes/rare/Pandafish
+fish:lakes/epic/Mooneye
+fish:lakes/epic/Bull Shark
+fish:sea/epic/Great White Shark
+fish:sea/epic/Aquathorn
+fish:caves/epic/Chasm Eel
+fish:caves/epic/Echo Snapper
+fish:lava/epic/Blazing Swordfish
+fish:lava/epic/Scaly Foot Snail
+fish:lava/epic/Obsidian Sword Fish
+fish:lava/epic/Fortress Grouper
+fish:fire_kingdom/epic/Arowana
+fish:abyss/epic/Darkness Eater
+fish:abyss/epic/Shadow Shark
+fish:end/epic/Snatcher Squid
+fish:sky/epic/Mantyvern
+fish:sky/epic/Father Sun
+fish:sky/epic/Mother Moon
+fish:sea/epic/Sun Emblem
+fish:sea/epic/Marstilus
+fish:sea/epic/Uranias Pisces
+fish:sea/epic/Pluto Snail
+fish:sea/epic/Neptune Koi
+fish:sea/epic/Saturn Cuttlefish
+fish:lakes/epic/Witchfish
+fish:sea/legendary/Coelacanth
+fish:caves/legendary/Devils Hole Pupfish
+fish:caves/legendary/Midas Fish
+fish:caves/legendary/Shiny Midas Fish
+fish:fire_kingdom/legendary/Agni Fish
+fish:abyss/legendary/Alpha Fish
+fish:end/legendary/Voidseeker
+fish:end/legendary/Dragon Fish
+fish:sky/legendary/Shooting Starfish
+fish:abandoned_city/legendary/The Old Mayor
+fish:skyscrapers/legendary/Charged Thunderfin
