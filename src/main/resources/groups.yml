@@ -150,6 +150,27 @@ groups:
   City Fish: ["fish:abandoned_city/*", "fish:skyscrapers/*"]
   Candy & Anywhere Fish: ["fish:*"]
 
+  # ValhallaMMO's stackable items ("vm:"). They always have the same data, so exact filters match them. Fillets are listed one by one,
+  # because most give a vanilla item.
+  Special Food:
+    ["vm:aegis_stroganoff", "vm:apple_pie", "vm:battle_burrito", "vm:beetroot_soup_health_boost", "vm:caviar",
+     "vm:churro", "vm:cooked_lionfish", "vm:cookies_fast", "vm:crystal_apple", "vm:glazed_ribs",
+     "vm:glow_berries_night_vision", "vm:golden_apple_pie", "vm:lembas_bread", "vm:luxurious_stew",
+     "vm:mushroom_stew_regeneration", "vm:poached_lobster", "vm:salmon_en_croute", "vm:stuffed_hen",
+     "vm:tender_steak", "vm:titanic_goulash", "vm:uni_sushi", "vm:wagyu_steak", "vm:chowder_1",
+     "vm:crappie_pair", "vm:fish_sauce"]
+  Fish Dishes: ["vm:dish_*"]
+  Herbs & Vials:
+    ["vm:tutor_lotus", "vm:steelblossom", "vm:shimmerleaf", "vm:pollen_stalks", "vm:knightreed",
+     "vm:bustling_fungus", "vm:noxious_spores", "vm:vial", "vm:vial_antiheal", "vm:vial_poison",
+     "vm:vial_hurt", "vm:vial_holy"]
+  Fishing Supplies:
+    ["vm:bait_*", "vm:fishing_bait", "vm:choral_leather", "vm:flying_fins", "vm:key_to_the_city",
+     "vm:lucky_sock", "vm:prismatic_gel", "vm:skipping_stone", "vm:star_chart", "vm:void_charm",
+     "vm:fillet_bedrock_bug", "vm:fillet_chasm_eel", "vm:fillet_darkness_eater", "vm:fillet_great_white_shark",
+     "vm:fillet_mahi_mahi", "vm:fillet_pluto_snail", "vm:fillet_salmon", "vm:fillet_saturn_cuttlefish",
+     "vm:fillet_witchfish"]
+
   # Coloured blocks: sixteen colours each, so one material per group.
   Dyes & Ink: ["*_DYE", INK_SAC, GLOW_INK_SAC]
   Carpets & Wool Shapes: ["*_CARPET", "*_WOOL_SLAB", "*_WOOL_STAIRS"]
@@ -283,7 +304,7 @@ groups:
      Crossbow"]
 
 # These may share items with the groups above, but not with each other. They sort gear by material instead of by
-# kind: use one way or the other in a storage, not both. "vm:" is a ValhallaMMO item, such as vm:iron_dagger.
+# kind, and arrows without the plain one: use one way or the other in a storage, not both.
 overlapping-groups:
   Mob Loot Gear:
     [IRON_PICKAXE, IRON_AXE, IRON_SHOVEL, IRON_HOE, IRON_SWORD, IRON_SPEAR, IRON_HELMET, IRON_CHESTPLATE,
@@ -319,6 +340,12 @@ overlapping-groups:
      "vm:wooden_warhammer", "vm:wooden_spear", "vm:wooden_greataxe", "vm:wooden_knuckles", "vm:stone_dagger",
      "vm:stone_mace", "vm:stone_rapier", "vm:stone_warhammer", "vm:stone_spear", "vm:stone_greataxe",
      "vm:stone_knuckles"]
+  # Every arrow named: ValhallaMMO also has recipes called ..._arrows that change a plain arrow.
+  Special Arrows:
+    [SPECTRAL_ARROW, TIPPED_ARROW, "vm:wooden_arrows", "vm:stone_arrows", "vm:flint_arrows",
+     "vm:copper_arrows", "vm:golden_arrows", "vm:iron_arrows", "vm:diamond_arrows", "vm:netherite_arrows",
+     "vm:carbon_arrows", "vm:ender_arrows", "vm:explosive_arrows", "vm:incendiary_arrows",
+     "vm:lightning_arrows", "vm:unholy_arrows", "vm:dripstone_arrows", "vm:razorfin_arrows"]
 
 # Items that get no group. An item that is in neither list is named in the log at startup.
 not-grouped:

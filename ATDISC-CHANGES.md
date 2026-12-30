@@ -12,7 +12,7 @@ everything this plugin reaches into is still there. How it works: `plugins/MODIF
 - **Why:** Minetorio's own groups overlap, which makes them hard to use for automatic storage.
 - **Since:** 1.0.0 (26083df)
 - **Status:** active
-- **When updating:** Check `Added 167 group filters` (148 before 1.1.0) in the log, and add new Minetorio items to `groups.yml`. A mover whose only filter is gone moves every item.
+- **When updating:** Check `Added 172 group filters` (148 before 1.1.0, 167 before 1.2.0) in the log, and add new Minetorio items to `groups.yml`. A mover whose only filter is gone moves every item.
 
 ## C2: 13 fish groups
 
@@ -33,6 +33,15 @@ everything this plugin reaches into is still there. How it works: `plugins/MODIF
 - **Since:** 1.1.0
 - **Status:** active
 - **When updating:** Uses ValhallaMMO's `CustomItemRegistry`, `CustomRecipeRegistry`, `ItemBuilder`, `ModifierContext` and `DynamicItemModifier`.
+
+## C4: 5 groups for ValhallaMMO's stackable items
+
+- **What:** Special Food, Fish Dishes, Herbs & Vials, Fishing Supplies and Special Arrows. Special Arrows overlaps with Arrows, which also has the plain one.
+- **Why:** These chests of the storage layout needed up to 38 single filters each (user, 2026-12-30).
+- **Since:** 1.2.0
+- **Status:** active
+- **When updating:** Also reads the `bait_`, `fillet_` and `dish_` recipes of our ValhallaMMO, from `getGridRecipes` and `getCookingRecipes`. New dishes
+  and bait join by themselves; other new items need an entry in `groups.yml`. Bait bought or crafted before its text changed doesn't match any more.
 
 ## Updates from the author
 

@@ -1,7 +1,7 @@
 # Storage groups
 
-MinetorioGroups adds these 167 group filters to Minetorio's movers. They are made for an automatic
-storage system: give each storage location its own group, or a few. An item is never in two of them, except gear, which is grouped
+MinetorioGroups adds these 172 group filters to Minetorio's movers. They are made for an automatic
+storage system: give each storage location its own group, or a few. An item is never in two of them, except arrows and gear, which is grouped
 both by kind and [by material](#gear-by-material).
 
 In a mover's filter menu they're called "Storage: Cobblestone", "Storage: Stone" and so on. Set the
@@ -196,6 +196,19 @@ What players catch with EvenMoreFish on ATDisc, by habitat as in the Angler's Jo
 - The four vanilla fish are here when they were caught. The same fish from a mob or a bucket is in **Raw Fish**.
 - Fish caught before an update that changed their description don't match any more.
 
+## ValhallaMMO items
+
+What stacks from ValhallaMMO on ATDisc. Its arrows are in [Special Arrows](#gear-by-material), its gear further down.
+
+| Group | Items | What's in it |
+| :--- | ---: | :--- |
+| **Special Food** | 25 | Food with effects: loot, plus Fisherman's Chowder, Crappie Pair and Fish Sauce. |
+| **Fish Dishes** | 38 | Every cooked fish. A dish with Fish Sauce on it doesn't match. |
+| **Herbs & Vials** | 12 | Alchemy herbs, the empty vial and the thrown ones. |
+| **Fishing Supplies** | 32 | All bait, fishing materials such as Bog Resin and Brine Pearl, and trinkets such as the Lucky Sock and Star Chart. |
+
+Vanilla items that fish are cut into, such as dyes and ingots, are in their usual groups.
+
 ## Coloured blocks
 
 Sixteen colours each, so one material per group.
@@ -311,6 +324,7 @@ share items with others, so use one way or the other in a storage. Elytra, shiel
 | **Diamond & Netherite Armor** | 8 | |
 | **Royal & Rare Gear** | 44 | Royal diamond and netherite gear, the assassin and turtle sets and the cleaver. |
 | **Leather, Wood & Stone Gear** | 30 |  |
+| **Special Arrows** | 18 | Spectral arrows, all tipped arrows and ValhallaMMO's 16. Everything but the plain arrow, which **Arrows** also has. |
 
 Plain gear matches, worn or not. Enchanted, renamed or crafted-to-a-quality gear doesn't, which goes for most ValhallaMMO weapons.
 Their plain versions are in these groups all the same, for movers that compare less strictly.

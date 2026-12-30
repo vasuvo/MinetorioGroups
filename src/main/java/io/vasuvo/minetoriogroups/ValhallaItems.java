@@ -15,6 +15,10 @@ final class ValhallaItems {
     private static final String ROOT = "me.athlaeos.valhallammo.";
     /** Loot versions of an item, whose stats grow with the player: the same thing for a group. */
     private static final Pattern LOOT_VERSION = Pattern.compile("_scaling(_with_skill)?$");
+    /** Other recipes for the same bait. */
+    private static final Pattern BAIT_VERSION = Pattern.compile("(_bound)?(_\\d+)?$");
+    /** The same dish from another kind of oven. */
+    private static final Pattern OVEN = Pattern.compile("_(smoker|furnace|campfire)$");
 
     interface Source {
         ItemStack get() throws ReflectiveOperationException;
@@ -28,7 +32,8 @@ final class ValhallaItems {
 
     /**
      * Every item by id, such as {@code vm:iron_dagger}: ValhallaMMO's custom items and, for things that only
-     * exist as a recipe, what a crafting recipe called {@code craft_...} makes. Items are made only when asked for.
+     * exist as a recipe, what a crafting recipe called {@code craft_...} makes. ATDisc's fishing recipes too:
+     * {@code vm:bait_...}, {@code vm:fillet_...} and {@code vm:dish_...}. Items are made only when asked for.
      */
     static Map<String, List<Source>> list(Plugin valhalla) throws ReflectiveOperationException {
         ClassLoader loader = valhalla.getClass().getClassLoader();
@@ -43,13 +48,33 @@ final class ValhallaItems {
 
         Class<?> recipes = Class.forName(ROOT + "crafting.CustomRecipeRegistry", true, loader);
         for (Map.Entry<?, ?> recipe : ((Map<?, ?>) recipes.getMethod("getGridRecipes").invoke(null)).entrySet()) {
-            String name = (String) recipe.getKey();
-            if (name.startsWith("craft_")) {
-                items.computeIfAbsent(id(name.substring("craft_".length())),
-                    id -> List.of(() -> crafted(loader, recipe.getValue())));
+            String id = gridId((String) recipe.getKey());
+            if (id != null) {
+                items.computeIfAbsent(id, key -> List.of(() -> crafted(loader, recipe.getValue())));
+            }
+        }
+        for (Map.Entry<?, ?> recipe : ((Map<?, ?>) recipes.getMethod("getCookingRecipes").invoke(null)).entrySet()) {
+            String id = cookingId((String) recipe.getKey());
+            if (id != null) {
+                items.computeIfAbsent(id, key -> List.of(() -> crafted(loader, recipe.getValue())));
             }
         }
         return items;
+    }
+
+    /** The item a crafting recipe makes, or null if the recipe isn't one that items are named after. */
+    static String gridId(String recipe) {
+        if (recipe.startsWith("craft_")) {
+            return id(recipe.substring("craft_".length()));
+        }
+        if (recipe.startsWith("bait_")) {
+            return PREFIX + BAIT_VERSION.matcher(recipe).replaceFirst("");
+        }
+        return recipe.startsWith("fillet_") ? PREFIX + recipe : null;
+    }
+
+    static String cookingId(String recipe) {
+        return recipe.startsWith("dish_") ? PREFIX + OVEN.matcher(recipe).replaceFirst("") : null;
     }
 
     private static ItemStack crafted(ClassLoader loader, Object recipe) throws ReflectiveOperationException {

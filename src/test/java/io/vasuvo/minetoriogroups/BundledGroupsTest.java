@@ -44,7 +44,7 @@ class BundledGroupsTest {
         ids.addAll(Files.readAllLines(Path.of("src/test/resources/minetorio-items.txt")));
         // Every fish on ATDisc, from its EvenMoreFish rarity files.
         ids.addAll(Files.readAllLines(Path.of("src/test/resources/fish.txt")));
-        // The ValhallaMMO gear on ATDisc that the groups are for.
+        // The ValhallaMMO items on ATDisc that the groups are for.
         ids.addAll(Files.readAllLines(Path.of("src/test/resources/valhalla-items.txt")));
         return ids;
     }
@@ -85,6 +85,18 @@ class BundledGroupsTest {
             MinetorioGroupsPlugin.withBuiltInGroups(
                 java.util.Map.of("Stone", List.of("STONE", "GRANITE")),
                 java.util.Map.of("Stone", List.of("STONE"), "Fish", List.of("fish:*"))));
+    }
+
+    @Test
+    void namesItemsAfterTheirRecipe() {
+        assertEquals("vm:fish_sauce", ValhallaItems.gridId("craft_fish_sauce"));
+        for (String recipe : List.of("bait_fly_lure", "bait_fly_lure_3", "bait_fly_lure_bound", "bait_fly_lure_bound_2")) {
+            assertEquals("vm:bait_fly_lure", ValhallaItems.gridId(recipe));
+        }
+        assertEquals("vm:fillet_aquathorn_2", ValhallaItems.gridId("fillet_aquathorn_2")); // not what fillet_aquathorn makes
+        assertEquals(null, ValhallaItems.gridId("salvage_iron_mace"));
+        assertEquals("vm:dish_sky_koi", ValhallaItems.cookingId("dish_sky_koi_campfire"));
+        assertEquals(null, ValhallaItems.cookingId("iron_ore_furnace"));
     }
 
     /** Smaller groups save nothing over adding the items to a filter directly. */
