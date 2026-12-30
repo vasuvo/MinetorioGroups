@@ -308,8 +308,8 @@ share items with others, so use one way or the other in a storage. Elytra, shiel
 | **Mob Loot Gear** | 54 | Iron, gold, copper and chainmail tools, weapons and armor: smelts to nuggets. |
 | **Diamond & Netherite Tools** | 8 |  |
 | **Diamond & Netherite Weapons** | 20 | With tridents and maces. |
-| **Diamond & Netherite Armor** | 9 | With turtle shells. |
-| **Royal & Rare Gear** | 43 | Royal diamond and netherite gear, the assassin and turtle sets and the cleaver. |
+| **Diamond & Netherite Armor** | 8 | |
+| **Royal & Rare Gear** | 44 | Royal diamond and netherite gear, the assassin and turtle sets and the cleaver. |
 | **Leather, Wood & Stone Gear** | 30 |  |
 
 Plain gear matches, worn or not. Enchanted, renamed or crafted-to-a-quality gear doesn't, which goes for most ValhallaMMO weapons.

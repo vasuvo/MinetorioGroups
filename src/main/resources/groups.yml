@@ -307,10 +307,10 @@ overlapping-groups:
      "vm:netherite_knuckles"]
   Diamond & Netherite Armor:
     [DIAMOND_HELMET, DIAMOND_CHESTPLATE, DIAMOND_LEGGINGS, DIAMOND_BOOTS, NETHERITE_HELMET,
-     NETHERITE_CHESTPLATE, NETHERITE_LEGGINGS, NETHERITE_BOOTS, TURTLE_HELMET]
+     NETHERITE_CHESTPLATE, NETHERITE_LEGGINGS, NETHERITE_BOOTS]
   Royal & Rare Gear:
     ["vm:royal_*", "vm:assassin_helmet", "vm:assassin_chestplate", "vm:assassin_leggings",
-     "vm:assassin_boots", "vm:turtle_helmet", "vm:turtle_chestplate", "vm:turtle_leggings", "vm:turtle_boots",
+     "vm:assassin_boots", TURTLE_HELMET, "vm:turtle_helmet", "vm:turtle_chestplate", "vm:turtle_leggings", "vm:turtle_boots",
      "vm:cleaver"]
   Leather, Wood & Stone Gear:
     [LEATHER_HELMET, LEATHER_CHESTPLATE, LEATHER_LEGGINGS, LEATHER_BOOTS, WOODEN_PICKAXE, WOODEN_AXE,

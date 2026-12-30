@@ -28,6 +28,7 @@ everything this plugin reaches into is still there. How it works: `plugins/MODIF
 
 - **What:** Tools, weapons and armor by material, with ValhallaMMO's weapons and rare gear. They overlap with the groups by kind (Pickaxes, Helmets
   ...), which stay because movers may use them.
+  Since 1.1.1 the turtle helmet is only in Royal & Rare Gear, with the rest of its set.
 - **Why:** The gear chests of the storage layout needed up to 54 single filters (user, 2026-12-30).
 - **Since:** 1.1.0
 - **Status:** active
