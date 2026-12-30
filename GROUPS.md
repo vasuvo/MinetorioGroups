@@ -295,8 +295,8 @@ Factory intermediates, made in bulk.
 
 | Group | Items | What's in it and why |
 | :--- | ---: | :--- |
-| **Belts & Lifts** | 10 | All belts and lifts, plus splitters and phasers. |
-| **Pipes & Liquids** | 7 | Pipes, junctions, valves, pumps, silos and barrels. |
+| **Belts & Lifts** | 10 | All belts and lifts in every color, plus splitters and phasers. |
+| **Pipes & Liquids** | 7 | Pipes and junctions of every stone, valves, pumps, silos and barrels. |
 | **Movers & Robots** | 10 | Movers and their upgrades, collectors, crates and the robot network. |
 | **Transport Devices** | 5 | Elevators, teleporters, train stations and locomotives: long-distance travel. |
 | **Generators** | 17 | Everything that makes power, and the boilers and mirrors that help. |

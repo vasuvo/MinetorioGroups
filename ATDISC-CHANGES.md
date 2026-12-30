@@ -43,6 +43,16 @@ everything this plugin reaches into is still there. How it works: `plugins/MODIF
 - **When updating:** Also reads the `bait_`, `fillet_` and `dish_` recipes of our ValhallaMMO, from `getGridRecipes` and `getCookingRecipes`. New dishes
   and bait join by themselves; other new items need an entry in `groups.yml`. Bait bought or crafted before its text changed doesn't match any more.
 
+## C5: Belts, lifts and pipes in every color
+
+- **What:** The groups take belts in any carpet color, lifts of any fence, and liquid pipes and junctions of andesite, granite or diorite. Before, only
+  the one in Minetorio's item list matched, such as a blue Express Transport Belt.
+- **Why:** Minetorio gives them the material they're crafted from, and all belts on ATDisc are white and all lifts oak, so most went to the
+  overflow chest (user, 2026-12-30).
+- **Since:** 1.2.1
+- **Status:** active
+- **When updating:** Check `lastCarpet`, `lastFence` and `lastWall` in Minetorio's `CrudeAssembler` for new items that follow a material.
+
 ## Updates from the author
 
 | Date | Author's version | Our version | Notes |

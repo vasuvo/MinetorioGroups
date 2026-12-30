@@ -104,16 +104,22 @@ public final class MinetorioGroupsPlugin extends JavaPlugin {
         Map<String, List<ItemStack>> groups = new LinkedHashMap<>();
         members.forEach((name, own) -> {
             List<ItemStack> stacks = new ArrayList<>();
+            List<ItemStack> recolored = new ArrayList<>(); // Last, because a group's icon shows its first ten items.
             for (String id : own) {
                 if (id.startsWith(ValhallaItems.PREFIX)) {
                     stacks.addAll(make(id, valhalla.get(id)));
                     continue;
                 }
                 stacks.addAll(items.get(id));
+                if (id.startsWith(MINETORIO_PREFIX)) {
+                    String kind = id.substring(MINETORIO_PREFIX.length());
+                    items.get(id).forEach(stack -> recolored.addAll(ItemVariants.ofMinetorio(kind, stack)));
+                }
                 if (!id.startsWith(MINETORIO_PREFIX) && !id.startsWith(FishItems.PREFIX)) {
                     stacks.addAll(ItemVariants.of(Material.valueOf(id)));
                 }
             }
+            stacks.addAll(recolored);
             groups.put(prefix + name, stacks.isEmpty() ? List.of(nothing()) : stacks);
             if (own.stream().anyMatch(id -> id.startsWith(FishItems.PREFIX))) {
                 fishGroups.put(prefix + name, own);

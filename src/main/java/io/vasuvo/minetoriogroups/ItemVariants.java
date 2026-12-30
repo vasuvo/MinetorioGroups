@@ -3,7 +3,9 @@ package io.vasuvo.minetoriogroups;
 import io.papermc.paper.registry.RegistryAccess;
 import io.papermc.paper.registry.RegistryKey;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
+import java.util.Set;
 import java.util.function.Consumer;
 import org.bukkit.Material;
 import org.bukkit.Registry;
@@ -21,6 +23,8 @@ import org.bukkit.inventory.meta.PotionMeta;
  * This lists the normal survival variants of such items so their group catches them.
  */
 final class ItemVariants {
+
+    private static final Set<String> STONES = Set.of("ANDESITE", "GRANITE", "DIORITE");
 
     private ItemVariants() {}
 
@@ -58,6 +62,35 @@ final class ItemVariants {
             default -> { }
         }
         return out;
+    }
+
+    /**
+     * Minetorio's belts take the color of the carpet they're crafted from, lifts the kind of fence, and pipes and
+     * junctions the kind of stone. They keep it when they're broken. Its item list only has one of each.
+     */
+    static List<ItemStack> ofMinetorio(String name, ItemStack stack) {
+        return Arrays.stream(Material.values())
+            .filter(type -> !type.isLegacy() && type != stack.getType() && isSameKind(name, type.name()))
+            .map(type -> {
+                ItemStack variant = stack.clone();
+                variant.setType(type); // As Minetorio does it, so the rest of the item stays the same.
+                return variant;
+            })
+            .toList();
+    }
+
+    static boolean isSameKind(String name, String material) {
+        if (name.endsWith("Transport Belt")) {
+            return material.endsWith("_CARPET");
+        }
+        if (name.endsWith("Transport Lift")) {
+            return material.endsWith("_FENCE");
+        }
+        return switch (name) {
+            case "Liquid Pipe" -> STONES.contains(material.replace("_WALL", "")) && material.endsWith("_WALL");
+            case "Liquid Junction" -> STONES.contains(material.replace("POLISHED_", "")) && material.startsWith("POLISHED_");
+            default -> false;
+        };
     }
 
     private static <M extends ItemMeta> void add(List<ItemStack> out, Material material, Class<M> type,
